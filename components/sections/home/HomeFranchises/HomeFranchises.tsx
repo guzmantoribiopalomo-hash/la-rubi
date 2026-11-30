@@ -8,25 +8,25 @@ const advantages = [
     id: 1,
     icon: "🏪",
     title: "Marca consolidada",
-    /*description: "y con historia",*/
+    description: ""/*"y con historia"*/,
   },
   {
     id: 2,
     icon: "🎓",
     title: "Formación personalizada",
-    /*description: "personalizada",*/
+    description: ""/*"personalizada"*/,
   },
   {
     id: 3,
     icon: "📈",
     title: "Modelo de negocio",
-    /*description: "probado",*/
+    description: ""/*"probado"*/,
   },
   {
     id: 4,
     icon: "🤝",
     title: "Acompañamiento",
-    /*description: "continuo",*/
+    description: ""/*"continuo"*/,
   },
 ];
 
