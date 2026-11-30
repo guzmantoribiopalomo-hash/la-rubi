@@ -40,7 +40,7 @@ const benefits = [
   {
     id: "expansion",
     title: "EXPANSIÓN CON SENTIDO",
-    description: "Llevamos el sabor de La Rubí a nuevas ciudades.",
+    description: "Llevamos el sabor de La Rubí a nuevos lugares.",
     icon: MapPin,
   },
 ];
@@ -53,7 +53,7 @@ export default function FranchiseBenefits() {
   return (
     <section
       className={styles.benefits}
-      aria-label="Ventajas de abrir una franquicia La Rubí"
+      aria-label="Ventajas de abrir un punto La Rubí"
     >
       <div className={styles.container}>
         <div className={styles.grid}>

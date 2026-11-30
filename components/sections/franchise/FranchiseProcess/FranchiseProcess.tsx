@@ -72,13 +72,13 @@ export default function FranchiseProcess() {
 
           <p className={styles.description}>
             Nuestro equipo te guía paso a paso para que
-            puedas abrir tu propia churrería La Rubí de
+            puedas abrir tu propio negocio de
             forma segura y con el respaldo de nuestra
             experiencia.
           </p>
 
           <Link
-            href="/abre-tu-franquicia"
+            href="/abre-tu-punto-rubi"
             className={styles.button}
           >
             QUIERO MÁS INFORMACIÓN

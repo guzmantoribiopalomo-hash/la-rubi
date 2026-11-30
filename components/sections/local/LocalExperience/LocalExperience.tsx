@@ -82,12 +82,12 @@ export default function LocalExperience() {
 
           {/* DESKTOP BUTTON */}
 
-          <Link
+          {/*<Link
             href="/nuestro-local/galeria"
             className={`${styles.button} ${styles.desktopButton}`}
           >
             VER GALERÍA DE FOTOS
-          </Link>
+          </Link>*/}
 
         </div>
 

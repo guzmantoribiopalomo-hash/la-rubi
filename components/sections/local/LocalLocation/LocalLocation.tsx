@@ -20,7 +20,7 @@ const location = {
   address: "Calle Empedrada, 13",
   postalCode: "45720",
 
-  phone: "690791425",
+  phone: "667474482",
 
   instagram: "@churrerialarubi",
   instagramUrl: "https://www.instagram.com/churrerialarubi/",

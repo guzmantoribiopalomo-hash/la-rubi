@@ -8,25 +8,25 @@ const advantages = [
     id: 1,
     icon: "🏪",
     title: "Marca consolidada",
-    description: "y con historia",
+    /*description: "y con historia",*/
   },
   {
     id: 2,
     icon: "🎓",
-    title: "Formación",
-    description: "personalizada",
+    title: "Formación personalizada",
+    /*description: "personalizada",*/
   },
   {
     id: 3,
     icon: "📈",
     title: "Modelo de negocio",
-    description: "probado",
+    /*description: "probado",*/
   },
   {
     id: 4,
     icon: "🤝",
     title: "Acompañamiento",
-    description: "continuo",
+    /*description: "continuo",*/
   },
 ];
 
@@ -49,7 +49,7 @@ export default function HomeFranchises() {
       <div className={styles.container}>
         <div className={styles.content}>
           <span className={styles.eyebrow}>
-            FRANQUICIAS
+            PUNTO RUBÍ
           </span>
 
           <h2
@@ -67,10 +67,10 @@ export default function HomeFranchises() {
           </p>
 
           <Link
-            href="/franquicias"
+            href="/punto-rubi"
             className={styles.button}
           >
-            DESCUBRE NUESTRAS FRANQUICIAS
+            DESCUBRE NUESTROS PUNTOS RUBÍ
           </Link>
         </div>
 

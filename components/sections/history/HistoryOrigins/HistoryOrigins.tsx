@@ -35,8 +35,8 @@ export default function HistoryOrigins() {
             receta familiar y una forma única de elaborar
             churros artesanos.
 
-            Lo que empezó como un pequeño obrador se
-            convirtió en una tradición que, generación
+            Lo que empezó con "los buñueleros",
+            se convirtió en una tradición que, generación
             tras generación, ha mantenido vivo el
             auténtico sabor de siempre.
           </p>

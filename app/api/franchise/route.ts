@@ -254,7 +254,7 @@ try {
                 color: #392419;
                 font-size: 15px;
               ">
-                Nueva solicitud de franquicia
+                Nueva solicitud de negocio
               </p>
 
             </div>
@@ -338,7 +338,7 @@ try {
               </p>
 
               <p>
-                <strong>¿Tiene experiencia en franquicias?</strong><br />
+                <strong>¿Tiene experiencia en negocios personales?</strong><br />
                 ${safeFranchiseExperience}
               </p>
 

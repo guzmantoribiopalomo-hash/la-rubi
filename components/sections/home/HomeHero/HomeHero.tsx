@@ -52,10 +52,10 @@ export default function HomeHero() {
             </Link>
 
             <Link
-              href="/abre-tu-franquicia"
+              href="/abre-tu-punto-rubi"
               className={styles.secondaryButton}
             >
-              ABRE TU FRANQUICIA
+              ABRE TU PUNTO RUBÍ
             </Link>
           </div>
         </div>

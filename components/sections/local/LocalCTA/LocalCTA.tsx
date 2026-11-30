@@ -40,10 +40,10 @@ export default function LocalCTA() {
           </p>
 
           <Link
-            href="/abre-tu-franquicia"
+            href="/abre-tu-punto-rubi"
             className={styles.button}
           >
-            QUIERO ABRIR UNA FRANQUICIA
+            QUIERO ABRIR UN PUNTO RUBÍ
 
             <svg
               width="16"

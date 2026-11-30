@@ -21,13 +21,13 @@ const contactDetails = [
   {
     id: "phone",
     label: "Teléfono",
-    lines: ["Próximamente"],
+    lines: ["667474482"],
     icon: Phone,
   },
   {
     id: "email",
     label: "Email",
-    lines: ["Próximamente"],
+    lines: ["info@churrerialarubi"],
     icon: Mail,
   },
   {

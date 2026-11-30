@@ -53,7 +53,7 @@ export default function FranchiseHero() {
           {/* EYEBROW */}
 
           <span className={styles.eyebrow}>
-            FRANQUICIAS
+            PUNTO RUBÍ
           </span>
 
           {/* TITLE */}
@@ -79,7 +79,7 @@ export default function FranchiseHero() {
 
           <div className={styles.actions}>
             <Link
-              href="/abre-tu-franquicia"
+              href="/abre-tu-punto-rubi"
               className={`${styles.button} ${styles.primaryButton}`}
             >
               QUIERO MÁS INFORMACIÓN
