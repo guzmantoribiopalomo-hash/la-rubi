@@ -5,9 +5,9 @@ import FranchiseApplicationStats from "@/components/sections/franchise-applicati
 import FranchiseApplicationForm from "@/components/sections/franchise-application/FranchiseApplicationForm/FranchiseApplicationForm";
 
 export const metadata: Metadata = {
-  title: "Abre tu franquicia | Churrería La Rubí",
+  title: "Abre tu punto Rubí | Churrería La Rubí",
   description:
-    "Forma parte de Churrería La Rubí. Descubre nuestro proyecto de franquicias y lleva nuestra tradición artesana a nuevos lugares.",
+    "Forma parte de Churrería La Rubí. Descubre nuestro proyecto de negocio y lleva nuestra tradición artesana a nuevos lugares.",
 };
 
 export default function AbreTuFranquiciaPage() {

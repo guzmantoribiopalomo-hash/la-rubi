@@ -60,10 +60,10 @@ export default function HistoryFuture() {
 
         <div className={styles.ctaWrapper}>
           <Link
-            href="/franquicias"
+            href="/punto-rubi"
             className={styles.button}
           >
-            ABRE TU FRANQUICIA
+            ABRE TU PUNTO RUBÍ
 
             <span aria-hidden="true">
               →

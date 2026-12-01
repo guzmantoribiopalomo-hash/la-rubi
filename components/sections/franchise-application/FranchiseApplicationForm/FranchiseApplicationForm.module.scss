@@ -29,12 +29,14 @@
 // ========================================
 
 .illustration {
+  display: flex;
+  align-items: center;
   position: relative;
-  align-self: stretch;
   min-height: 420px;
 }
 
 .illustrationImage {
+  position: relative!important;
   object-fit: contain;
   object-position: center bottom;
 }

@@ -14,7 +14,7 @@ const faqs = [
     id: "investment",
     question: "¿Qué incluye la inversión?",
     answer:
-      "La inversión contempla los principales elementos necesarios para poner en marcha el negocio, como la adecuación del local, el equipamiento y la formación inicial. El alcance definitivo se detallará en la propuesta de franquicia.",
+      "La inversión contempla los principales elementos necesarios para poner en marcha el negocio, como el equipamiento y la formación inicial. El alcance final se detallará en la propuesta definitiva.",
   },
   {
     id: "location",
@@ -26,7 +26,7 @@ const faqs = [
     id: "opening",
     question: "¿Cuánto tiempo se tarda en abrir?",
     answer:
-      "El plazo dependerá de factores como el estado del local, las licencias necesarias y las obras de adecuación. Durante la planificación estableceremos un calendario adaptado a cada proyecto.",
+      "El plazo dependerá de factores como el estado del local, las licencias necesarias y las obras de adecuación, en caso de ser necesarias. Durante la planificación estableceremos un calendario adaptado a cada proyecto.",
   },
   {
     id: "training",

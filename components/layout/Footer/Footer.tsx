@@ -95,7 +95,7 @@ export default function Footer() {
           </Link>
         </div>
 
-        {/* CTA FRANQUICIAS */}
+        {/* CTA PUNTO RUBÍ */}
         <div className={styles.franchise}>
           <Link
             href={franchiseCTA.href}

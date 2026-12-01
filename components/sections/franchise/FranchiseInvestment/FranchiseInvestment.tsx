@@ -11,16 +11,16 @@ const investmentItems = [
   {
     id: "initial-investment",
     title: "Inversión necesaria",
-    value: "Desde 150.000 €",
+    value: "Desde 10.000 €",
     description:
-      "Incluye obra, equipamiento, formación inicial y apoyo en la apertura.",
+      "Equipamiento, formación inicial y apoyo en la apertura.",
     image: "/images/franchise/investment/franquicias-3-1.webp",
     imageAlt: "Ilustración artesanal de una taza de café con granos",
   },
   {
     id: "entry-fee",
     title: "Canon de entrada",
-    value: "18.000 €",
+    value: "Desde 4.000 €",
     description:
       "Acceso a la marca, know-how, formación y acompañamiento continuo.",
     image: "/images/franchise/investment/franquicias-3-2.webp",
@@ -29,7 +29,7 @@ const investmentItems = [
   {
     id: "royalty",
     title: "Royalty",
-    value: "3,5 % sobre las ventas",
+    value: "Cuota fija mensual",
     description:
       "Un modelo justo, alineado con tu crecimiento.",
     image: "/images/franchise/investment/franquicias-3-3.webp",
@@ -68,13 +68,13 @@ export default function FranchiseInvestment() {
           </h2>
 
           <p className={styles.description}>
-            Te ofrecemos un modelo de franquicia transparente,
+            Te ofrecemos un modelo de negocio transparente,
             con una inversión ajustada y todo el apoyo necesario
-            para que tu churrería La Rubí sea un éxito.
+            para que tu punto La Rubí sea un éxito.
           </p>
 
           <Link
-            href="/abre-tu-franquicia"
+            href="/abre-tu-punto-rubi"
             className={styles.button}
           >
             SOLICITAR INFORMACIÓN

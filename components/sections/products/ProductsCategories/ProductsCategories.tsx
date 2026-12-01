@@ -14,7 +14,7 @@ const products = [
     description:
       "Crujientes por fuera y tiernos por dentro. Elaborados cada día con nuestra receta tradicional.",
     image: "/images/products/categories/productos-2-1.webp",
-    href: "/productos/churros",
+    /*href: "/productos/churros",*/
   },
   {
     id: 2,
@@ -22,7 +22,7 @@ const products = [
     description:
       "Cacao de alta calidad con textura densa y sabor intenso. El acompañamiento perfecto.",
     image: "/images/products/categories/productos-2-2.webp",
-    href: "/productos/chocolate",
+    /*href: "/productos/chocolate",*/
   },
   {
     id: 3,
@@ -30,7 +30,7 @@ const products = [
     description:
       "Cafés seleccionados y bebidas para disfrutar en cualquier momento del día.",
     image: "/images/products/categories/productos-2-3.webp",
-    href: "/productos/cafes-y-bebidas",
+    /*href: "/productos/cafes-y-bebidas",*/
   },
   {
     id: 4,
@@ -38,7 +38,7 @@ const products = [
     description:
       "Más que churros, una selección de elaboraciones tradicionales y sabores únicos.",
     image: "/images/products/categories/productos-2-4.webp",
-    href: "/productos/especialidades",
+    /*href: "/productos/especialidades",*/
   },
 ];
 
@@ -118,11 +118,11 @@ export default function ProductsCategories() {
               key={product.id}
               className={styles.productCard}
             >
-              <Link
+              {/*<Link
                 href={product.href}
                 className={styles.productLink}
                 aria-label={`Descubrir ${product.name}`}
-              >
+              >*/}
 
                 {/* IMAGE */}
 
@@ -153,9 +153,9 @@ export default function ProductsCategories() {
 
                   {/* DESKTOP BUTTON */}
 
-                  <span className={styles.productButton}>
+                  {/*<span className={styles.productButton}>
                     VER MÁS
-                  </span>
+                  </span>*/}
                 </div>
 
                 {/* MOBILE ARROW */}
@@ -167,7 +167,7 @@ export default function ProductsCategories() {
                   →
                 </span>
 
-              </Link>
+              {/*</Link>*/}
             </article>
           ))}
         </div>

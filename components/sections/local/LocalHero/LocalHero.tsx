@@ -102,10 +102,10 @@ export default function LocalHero() {
             </Link>
 
             <Link
-              href="/abre-tu-franquicia"
+              href="/abre-tu-punto-rubi"
               className={`${styles.button} ${styles.secondaryButton}`}
             >
-              ABRE TU FRANQUICIA
+              ABRE TU PUNTO RUBÍ
             </Link>
 
           </div>

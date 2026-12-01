@@ -1,7 +1,7 @@
 import Image from "next/image";
 import styles from "./FranchiseApplicationStats.module.scss";
 
-const figures = [
+/*const figures = [
   {
     image: "/images/franchise-application/stats/abre-tu-franquicia-2-1.webp",
     value: "+70",
@@ -17,23 +17,23 @@ const figures = [
     value: "+25.000",
     label: "Clientes diarios",
   },
-];
+];*/
 
 const investment = [
   {
     image: "/images/franchise-application/stats/abre-tu-franquicia-2-4.webp",
     title: "Inversión necesaria",
-    value: "Desde 150.000 €",
+    value: "Desde 10.000 €",
   },
   {
     image: "/images/franchise-application/stats/abre-tu-franquicia-2-5.webp",
     title: "Canon de entrada",
-    value: "18.000 €",
+    value: "4.000 €",
   },
   {
     image: "/images/franchise-application/stats/abre-tu-franquicia-2-6.webp",
     title: "Royalty",
-    value: "3,5 % sobre las ventas",
+    value: "Cuota fija mensual",
   },
 ];
 
@@ -41,7 +41,7 @@ export default function FranchiseApplicationStats() {
   return (
     <section className={styles.section}>
       <div className={styles.container}>
-        <div className={styles.figuresGrid}>
+        {/*<div className={styles.figuresGrid}>
           {figures.map((item) => (
             <div className={styles.figure} key={item.label}>
               <div className={styles.figureImage}>
@@ -59,7 +59,7 @@ export default function FranchiseApplicationStats() {
               </div>
             </div>
           ))}
-        </div>
+        </div>*/}
 
         <div className={styles.investmentGrid}>
           {investment.map((item) => (

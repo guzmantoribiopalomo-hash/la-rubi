@@ -197,9 +197,10 @@ export default function HomeInstagram() {
 
         <div className={styles.action}>
           <Link
-            href="/"
+            href="https://www.instagram.com/churrerialarubi/"
             className={styles.button}
             aria-label="Ver Instagram de Churrería La Rubí"
+            target="_blank"
           >
             <svg
               width="18"

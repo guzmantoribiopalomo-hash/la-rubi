@@ -30,9 +30,9 @@ export default function FranchiseApplicationHero() {
 
       <div className={styles.container}>
         <div className={styles.content}>
-          <span className={styles.eyebrow}>
+          {/*<span className={styles.eyebrow}>
             Nuevas franquicias
-          </span>
+          </span>*/}
 
           <h1
             id="franchise-application-title"
@@ -51,7 +51,7 @@ export default function FranchiseApplicationHero() {
           </p>
 
           <Link
-            href="#solicitud-franquicia"
+            href="#solicitud-punto-rubi"
             className={styles.cta}
           >
             Quiero más información

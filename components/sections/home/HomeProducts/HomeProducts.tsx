@@ -40,7 +40,7 @@ const products = [
   {
     id: 4,
     name: "Especialidades",
-    description: "Más que churros, una experiencia completa.",
+    description: "Nuestros churros y chocolate, una experiencia completa.",
     image: "/images/home/products/products-especialidades.webp",
   },
 ];

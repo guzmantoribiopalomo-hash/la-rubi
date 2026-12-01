@@ -216,7 +216,7 @@ export default function FranchiseApplicationForm() {
   return (
     <section
       className={styles.section}
-      id="solicitud-franquicia"
+      id="solicitud-punto-rubi"
     >
       <div className={styles.container}>
         {/* ========================================
@@ -225,7 +225,7 @@ export default function FranchiseApplicationForm() {
 
         <div className={styles.illustration}>
           <Image
-            src="/images/franchise-application/form/abre-tu-franquicia-3.webp"
+            src="/images/contact/info/contacto-2.webp"
             alt="Ilustración de la fachada de Churrería La Rubí"
             fill
             sizes="(max-width: 1024px) 0px, 35vw"
@@ -245,7 +245,7 @@ export default function FranchiseApplicationForm() {
           <h2 className={styles.title}>
             Hablemos
             <br />
-            de tu franquicia
+            de tu negocio
           </h2>
 
           <p className={styles.description}>
@@ -403,11 +403,11 @@ export default function FranchiseApplicationForm() {
               onChange={handleChange}
               required
               className={styles.select}
-              aria-label="Experiencia previa en franquicias"
+              aria-label="Experiencia previa en negocios personales"
               disabled={isSubmitting}
             >
               <option value="" disabled>
-                ¿Tienes experiencia previa en franquicias?*
+                ¿Tiene experiencia en negocios personales?*
               </option>
 
               <option value="yes">Sí</option>
