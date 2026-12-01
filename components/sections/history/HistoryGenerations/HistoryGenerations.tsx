@@ -81,9 +81,10 @@ export default function HistoryGenerations() {
 
         </div>
 
+          {/*
         {/* ========================================
             TIMELINE
-        ======================================== */}
+        ======================================== /}
 
         <ol className={styles.timeline}>
 
@@ -93,14 +94,14 @@ export default function HistoryGenerations() {
               className={styles.timelineItem}
             >
 
-              {/* TIMELINE MARKER */}
+              {/* TIMELINE MARKER /}
 
               <div
                 className={styles.timelineMarker}
                 aria-hidden="true"
               />
 
-              {/* GENERATION CONTENT */}
+              {/* GENERATION CONTENT *}
 
               <div className={styles.generationContent}>
 
@@ -112,7 +113,7 @@ export default function HistoryGenerations() {
                   {generation.title}
                 </p>
 
-                {/* GENERATION IMAGE */}
+                {/* GENERATION IMAGE *}
 
                 <div className={styles.imageWrapper}>
 
@@ -131,7 +132,7 @@ export default function HistoryGenerations() {
             </li>
           ))}
 
-        </ol>
+        </ol>*/}
 
       </div>
     </section>

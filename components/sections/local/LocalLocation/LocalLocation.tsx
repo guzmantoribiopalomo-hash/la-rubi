@@ -1,7 +1,8 @@
 import {
   MapPin,
   Clock3,
-  Phone
+  Phone,
+  Mail
 } from "lucide-react";
 
 import { FaInstagram } from "react-icons/fa6";
@@ -21,6 +22,8 @@ const location = {
   postalCode: "45720",
 
   phone: "667474482",
+
+  email: "info@churrerialarubi",
 
   instagram: "@churrerialarubi",
   instagramUrl: "https://www.instagram.com/churrerialarubi/",
@@ -190,6 +193,33 @@ export default function LocalLocation() {
                   className={styles.infoLink}
                 >
                   {location.phone}
+                </a>
+
+              </div>
+            </div>
+          )}
+
+          {/* EMAIL */}
+          {location.email && (
+            <div className={styles.infoItem}>
+
+              <Mail
+                className={styles.icon}
+                strokeWidth={1.7}
+                aria-hidden="true"
+              />
+
+              <div className={styles.infoContent}>
+
+                <h3 className={styles.infoTitle}>
+                  EMAIL
+                </h3>
+
+                <a
+                  href={`tel:${location.email.replace(/\s/g, "")}`}
+                  className={styles.infoLink}
+                >
+                  {location.email}
                 </a>
 
               </div>

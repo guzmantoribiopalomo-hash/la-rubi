@@ -6,6 +6,8 @@ import {
   Clock3,
 } from "lucide-react";
 
+import { FaInstagram } from "react-icons/fa6";
+
 import styles from "./ContactInfo.module.scss";
 
 const contactDetails = [
@@ -19,18 +21,6 @@ const contactDetails = [
     icon: MapPin,
   },
   {
-    id: "phone",
-    label: "Teléfono",
-    lines: ["667474482"],
-    icon: Phone,
-  },
-  {
-    id: "email",
-    label: "Email",
-    lines: ["info@churrerialarubi"],
-    icon: Mail,
-  },
-  {
     id: "hours",
     label: "Horario",
     lines: [
@@ -38,6 +28,28 @@ const contactDetails = [
       "7:30 – 12:00",
     ],
     icon: Clock3,
+  },
+  {
+    id: "phone",
+    label: "Teléfono",
+    lines: ["667474482"],
+    icon: Phone,
+    href: "tel:+34667474482",
+  },
+  {
+    id: "email",
+    label: "Email",
+    lines: ["info@churrerialarubi"],
+    icon: Mail,
+    href: "mailto:info@churrerialarubi",
+  },
+  {
+    id: "instagram",
+    label: "Síguenos",
+    lines: ["@churrerialarubi"],
+    icon: FaInstagram,
+    href: "https://www.instagram.com/churrerialarubi/",
+    external: true,
   },
 ];
 
@@ -97,11 +109,26 @@ export default function ContactInfo() {
                   <h3 className={styles.detailTitle}>
                     {detail.label}
                   </h3>
-
                   <p className={styles.detailText}>
                     {detail.lines.map((line, index) => (
                       <span key={index}>
-                        {line}
+                        {detail.href ? (
+                          <a
+                            href={detail.href}
+                            className={styles.detailLink}
+                            target={detail.external ? "_blank" : undefined}
+                            rel={
+                              detail.external
+                                ? "noopener noreferrer"
+                                : undefined
+                            }
+                          >
+                            {line}
+                          </a>
+                        ) : (
+                          line
+                        )}
+
                         {index < detail.lines.length - 1 && (
                           <br />
                         )}

@@ -1,34 +1,49 @@
 import Image from "next/image";
 import Link from "next/link";
 
+import {
+  Store,
+  GraduationCap,
+  ChartNoAxesCombined,
+  Handshake,
+} from "lucide-react";
+
 import styles from "./HomeFranchises.module.scss";
+
+/* ========================================
+   ADVANTAGES DATA
+======================================== */
 
 const advantages = [
   {
     id: 1,
-    icon: "🏪",
     title: "Marca consolidada",
-    description: ""/*"y con historia"*/,
+    description: "",
+    icon: Store,
   },
   {
     id: 2,
-    icon: "🎓",
     title: "Formación personalizada",
-    description: ""/*"personalizada"*/,
+    description: "",
+    icon: GraduationCap,
   },
   {
     id: 3,
-    icon: "📈",
     title: "Modelo de negocio",
-    description: ""/*"probado"*/,
+    description: "",
+    icon: ChartNoAxesCombined,
   },
   {
     id: 4,
-    icon: "🤝",
     title: "Acompañamiento",
-    description: ""/*"continuo"*/,
+    description: "",
+    icon: Handshake,
   },
 ];
+
+/* ========================================
+   HOME FRANCHISES
+======================================== */
 
 export default function HomeFranchises() {
   return (
@@ -36,6 +51,8 @@ export default function HomeFranchises() {
       className={styles.franchises}
       aria-labelledby="home-franchises-title"
     >
+      {/* BACKGROUND */}
+
       <div className={styles.background}>
         <Image
           src="/images/home/franchises/franchises-bg.webp"
@@ -47,6 +64,9 @@ export default function HomeFranchises() {
       </div>
 
       <div className={styles.container}>
+
+        {/* CONTENT */}
+
         <div className={styles.content}>
           <span className={styles.eyebrow}>
             PUNTO RUBÍ
@@ -74,28 +94,40 @@ export default function HomeFranchises() {
           </Link>
         </div>
 
+        {/* ADVANTAGES */}
+
         <div className={styles.advantages}>
-          {advantages.map((advantage) => (
-            <div
-              key={advantage.id}
-              className={styles.advantage}
-            >
-              <span
-                className={styles.icon}
-                aria-hidden="true"
+          {advantages.map((advantage) => {
+            const Icon = advantage.icon;
+
+            return (
+              <div
+                key={advantage.id}
+                className={styles.advantage}
               >
-                {advantage.icon}
-              </span>
+                {/* ICON */}
 
-              <h3 className={styles.advantageTitle}>
-                {advantage.title}
-              </h3>
+                <span
+                  className={styles.icon}
+                  aria-hidden="true"
+                >
+                  <Icon strokeWidth={1.7} />
+                </span>
 
-              <p className={styles.advantageDescription}>
-                {advantage.description}
-              </p>
-            </div>
-          ))}
+                {/* TITLE */}
+
+                <h3 className={styles.advantageTitle}>
+                  {advantage.title}
+                </h3>
+
+                {/* DESCRIPTION */}
+
+                <p className={styles.advantageDescription}>
+                  {advantage.description}
+                </p>
+              </div>
+            );
+          })}
         </div>
       </div>
     </section>
