@@ -1,0 +1,285 @@
+@use "../../../../styles/abstracts/variables" as *;
+@use "../../../../styles/abstracts/mixins" as *;
+
+/* ========================================
+   LEGAL CONTENT
+======================================== */
+
+.legal {
+  width: 100%;
+
+  background-color: $color-cream;
+  color: $color-dark;
+}
+
+.container {
+  @include container;
+
+  max-width: 1000px;
+
+  padding-block: 5rem;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+.header {
+  margin-bottom: 4rem;
+
+  text-align: center;
+}
+
+.eyebrow {
+  display: block;
+
+  margin-bottom: 1rem;
+
+  color: $color-burgundy;
+
+  font-family: $font-primary;
+  font-size: 0.75rem;
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0;
+
+  color: $color-burgundy;
+
+  font-family: $font-heading;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 400;
+
+  line-height: 1.1;
+}
+
+.decorativeLine {
+  display: block;
+
+  width: 60px;
+  height: 2px;
+
+  margin: 1.5rem auto;
+
+  background-color: $color-burgundy;
+}
+
+.lastUpdated {
+  margin: 0;
+
+  font-family: $font-primary;
+  font-size: 0.8rem;
+
+  opacity: 0.65;
+}
+
+.introduction {
+  max-width: 750px;
+
+  margin: 1.5rem auto 0;
+
+  font-family: $font-primary;
+  font-size: 0.95rem;
+
+  line-height: 1.8;
+}
+
+/* ========================================
+   CONTENT
+======================================== */
+
+.content {
+  display: flex;
+  flex-direction: column;
+
+  gap: 2.5rem;
+}
+
+.section {
+  padding-bottom: 2rem;
+
+  border-bottom: 1px solid rgba(155, 25, 36, 0.15);
+
+  scroll-margin-top: 120px;
+
+  &:last-child {
+    padding-bottom: 0;
+
+    border-bottom: none;
+  }
+}
+
+.sectionTitle {
+  margin: 0 0 1.25rem;
+
+  color: $color-burgundy;
+
+  font-family: $font-heading;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 400;
+
+  line-height: 1.3;
+}
+
+.sectionContent {
+  font-family: $font-primary;
+  font-size: 0.9rem;
+
+  line-height: 1.8;
+
+  overflow-wrap: anywhere;
+
+  p {
+    margin: 0 0 1rem;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  h3 {
+    margin: 1.5rem 0 0.75rem;
+
+    color: $color-burgundy;
+
+    font-size: 1rem;
+    font-weight: 700;
+  }
+
+  ul,
+  ol {
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+  }
+
+  ul {
+    list-style: disc;
+  }
+
+  ol {
+    list-style: decimal;
+  }
+
+  li {
+    margin-bottom: 0.5rem;
+  }
+
+  strong {
+    font-weight: 700;
+  }
+
+  a {
+    color: $color-burgundy;
+
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+
+    transition: opacity 0.2s ease;
+
+    &:hover {
+      opacity: 0.75;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-burgundy;
+      outline-offset: 3px;
+    }
+  }
+
+  table {
+    display: block;
+
+    width: 100%;
+
+    margin-block: 1.5rem;
+
+    overflow-x: auto;
+
+    border-collapse: collapse;
+
+    font-size: 0.85rem;
+  }
+
+  th,
+  td {
+    padding: 0.9rem 1rem;
+
+    border: 1px solid rgba(155, 25, 36, 0.15);
+
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    background-color: $color-burgundy;
+    color: $color-white;
+
+    font-weight: 600;
+  }
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 1023px) {
+  .container {
+    padding-block: 4rem;
+  }
+
+  .header {
+    margin-bottom: 3rem;
+  }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 767px) {
+  .container {
+    padding-block: 3rem;
+  }
+
+  .header {
+    margin-bottom: 2.5rem;
+  }
+
+  .title {
+    font-size: clamp(2.3rem, 8vw, 3rem);
+  }
+
+  .introduction {
+    font-size: 0.85rem;
+  }
+
+  .content {
+    gap: 2rem;
+  }
+
+  .section {
+    padding-bottom: 1.5rem;
+  }
+
+  .sectionTitle {
+    margin-bottom: 1rem;
+
+    font-size: 1.5rem;
+  }
+
+  .sectionContent {
+    font-size: 0.85rem;
+
+    line-height: 1.75;
+
+    th,
+    td {
+      padding: 0.65rem;
+    }
+  }
+}
