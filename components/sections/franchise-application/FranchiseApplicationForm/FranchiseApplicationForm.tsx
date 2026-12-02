@@ -4,6 +4,8 @@ import { useState, type ChangeEvent, type FormEvent } from "react";
 import Image from "next/image";
 import styles from "./FranchiseApplicationForm.module.scss";
 
+import { legalData } from "@/lib/legal/legal-data";
+
 const autonomousCommunities = [
   "Andalucía",
   "Aragón",
@@ -414,6 +416,48 @@ export default function FranchiseApplicationForm() {
               <option value="no">No</option>
             </select>
 
+            {/* INFORMACIÓN SOBRE PROTECCIÓN DE DATOS */}
+
+            <div className={styles.privacyNotice}>
+              <p>
+                <strong>Responsable:</strong>{" "}
+                {legalData.legalName} (NIF: {legalData.taxId}).
+                <br />
+
+                <strong>Finalidad:</strong> gestionar y valorar
+                tu solicitud de apertura de un Punto Rubí,
+                facilitarte información sobre nuestro modelo
+                de negocio y, si lo autorizas, enviarte
+                comunicaciones comerciales.
+                <br />
+
+                <strong>Legitimación:</strong> aplicación de
+                medidas precontractuales a petición del
+                interesado y consentimiento para el envío
+                de comunicaciones comerciales.
+                <br />
+
+                <strong>Destinatarios:</strong> proveedores de
+                servicios tecnológicos y autoridades públicas
+                cuando exista una obligación legal.
+                <br />
+
+                <strong>Derechos:</strong> acceso, rectificación,
+                supresión y demás derechos aplicables.
+                <br />
+
+                <strong>Información adicional:</strong>{" "}
+                <a
+                  href="/politica-de-privacidad"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Política de privacidad
+                </a>
+                .
+              </p>
+            </div>
+
             {/* ========================================
                 CONSENTIMIENTOS
             ======================================== */}
@@ -452,11 +496,19 @@ export default function FranchiseApplicationForm() {
                   Autorizo la recogida y el tratamiento de mis datos
                   personales facilitados en el presente formulario
                   para los fines descritos en el{" "}
-                  <a href="/aviso-legal">
+                  <a
+                    href="/aviso-legal"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     aviso legal
                   </a>{" "}
                   y la{" "}
-                  <a href="/politica-de-privacidad">
+                  <a
+                    href="/politica-de-privacidad"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     política de privacidad
                   </a>
                   .

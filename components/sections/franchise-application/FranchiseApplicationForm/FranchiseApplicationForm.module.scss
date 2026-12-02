@@ -209,6 +209,30 @@
   }
 }
 
+.privacyNotice {
+  font-family: $font-primary;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: inherit;
+
+  p {
+    margin: 0;
+  }
+
+  strong {
+    font-weight: 600;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: underline;
+
+    &:hover {
+      text-decoration: none;
+    }
+  }
+}
+
 // ========================================
 // BOTÓN
 // ========================================

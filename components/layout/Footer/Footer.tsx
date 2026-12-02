@@ -9,6 +9,8 @@ import { FaInstagram, FaFacebookF } from "react-icons/fa";
 import { navigation, franchiseCTA } from "@/config/navigation";
 import { siteConfig } from "@/config/site";
 
+import CookieSettingsButton from "@/components/cookies/cookie-settings-button/CookieSettingsButton";
+
 import styles from "./Footer.module.scss";
 
 const legalLinks = [
@@ -18,11 +20,11 @@ const legalLinks = [
   },
   {
     label: "Política de privacidad",
-    href: "/politica-privacidad",
+    href: "/politica-de-privacidad",
   },
   {
     label: "Política de cookies",
-    href: "/politica-cookies",
+    href: "/politica-de-cookies",
   },
 ];
 
@@ -82,6 +84,7 @@ export default function Footer() {
             href={siteConfig.social.instagram}
             aria-label="Instagram de Churrería La Rubí"
             target="_blank"
+            rel="noopener noreferrer"
           >
             <FaInstagram />
           </Link>
@@ -90,6 +93,7 @@ export default function Footer() {
             href={siteConfig.social.facebook}
             aria-label="Facebook de Churrería La Rubí"
             target="_blank"
+            rel="noopener noreferrer"
           >
             <FaFacebookF />
           </Link>
@@ -117,11 +121,22 @@ export default function Footer() {
             <ul className={styles.legalLinks}>
               {legalLinks.map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href}>
+                  <Link
+                    href={link.href}
+                    aria-current={
+                      pathname === link.href
+                        ? "page"
+                        : undefined
+                    }
+                  >
                     {link.label}
                   </Link>
                 </li>
               ))}
+
+              <li>
+                <CookieSettingsButton variant="link" />
+              </li>
             </ul>
           </nav>
         </div>

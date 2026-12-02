@@ -6,6 +6,10 @@ import Footer from "@/components/layout/Footer/Footer";
 
 import "@/styles/globals.scss";
 
+import CookieProvider from "@/components/cookies/cookie-provider/CookieProvider";
+import CookieBanner from "@/components/cookies/cookie-banner/CookieBanner";
+import CookieSettings from "@/components/cookies/cookie-settings/CookieSettings";
+
 const montserrat = Montserrat({
   subsets: ["latin"],
   variable: "--font-montserrat",
@@ -34,9 +38,13 @@ export default function RootLayout({
       <body
         className={`${montserrat.variable} ${playfair.variable}`}
       >
-        <Header />
-        {children}
-        <Footer />
+        <CookieProvider>
+          <Header />
+          {children}
+          <Footer />
+          <CookieBanner />
+          <CookieSettings />
+        </CookieProvider>
       </body>
     </html>
   );

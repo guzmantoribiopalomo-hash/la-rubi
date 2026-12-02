@@ -1,11 +1,15 @@
+"use client";
+
 import {
   MapPin,
   Clock3,
   Phone,
-  Mail
+  Mail,
 } from "lucide-react";
 
 import { FaInstagram } from "react-icons/fa6";
+
+import { useCookieConsent } from "@/components/cookies/cookie-provider/CookieProvider";
 
 import styles from "./LocalLocation.module.scss";
 
@@ -46,6 +50,19 @@ const location = {
 ======================================== */
 
 export default function LocalLocation() {
+  /* ========================================
+     COOKIE CONSENT
+  ======================================== */
+
+  const {
+    isReady,
+    hasPermission,
+    openSettings,
+  } = useCookieConsent();
+
+  const canLoadMap =
+    isReady && hasPermission("external");
+
   return (
     <section
       id="ubicacion"
@@ -88,25 +105,25 @@ export default function LocalLocation() {
 
           {/* MAP BUTTON */}
 
-<a
-  href={location.mapsUrl}
-  target="_blank"
-  rel="noopener noreferrer"
-  className={styles.button}
-  aria-label="Cómo llegar a Churrería La Rubí con Google Maps"
->
-  <svg
-    width="17"
-    height="17"
-    viewBox="0 0 24 24"
-    fill="currentColor"
-    aria-hidden="true"
-  >
-    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z" />
-  </svg>
+          <a
+            href={location.mapsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.button}
+            aria-label="Cómo llegar a Churrería La Rubí con Google Maps"
+          >
+            <svg
+              width="17"
+              height="17"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z" />
+            </svg>
 
-  CÓMO LLEGAR
-</a>
+            CÓMO LLEGAR
+          </a>
 
         </div>
 
@@ -189,7 +206,7 @@ export default function LocalLocation() {
                 </h3>
 
                 <a
-                  href={`tel:${location.phone.replace(/\s/g, "")}`}
+                  href={`tel:+34${location.phone.replace(/\s/g, "")}`}
                   className={styles.infoLink}
                 >
                   {location.phone}
@@ -200,6 +217,7 @@ export default function LocalLocation() {
           )}
 
           {/* EMAIL */}
+
           {location.email && (
             <div className={styles.infoItem}>
 
@@ -216,7 +234,7 @@ export default function LocalLocation() {
                 </h3>
 
                 <a
-                  href={`tel:${location.email.replace(/\s/g, "")}`}
+                  href={`mailto:${location.email}`}
                   className={styles.infoLink}
                 >
                   {location.email}
@@ -231,8 +249,8 @@ export default function LocalLocation() {
           <div className={styles.infoItem}>
 
             <FaInstagram
-                className={styles.icon}
-                aria-hidden="true"
+              className={styles.icon}
+              aria-hidden="true"
             />
 
             <div className={styles.infoContent}>
@@ -261,14 +279,61 @@ export default function LocalLocation() {
 
         <div className={styles.mapWrapper}>
 
-          <iframe
-            src={location.mapsEmbedUrl}
-            title={`Ubicación de ${location.name} en Camuñas, Toledo`}
-            className={styles.map}
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            allowFullScreen
-          />
+          {canLoadMap ? (
+
+            /* GOOGLE MAPS */
+
+            <iframe
+              src={location.mapsEmbedUrl}
+              title={`Ubicación de ${location.name} en Camuñas, Toledo`}
+              className={styles.map}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+            />
+
+          ) : (
+
+            /* MAP PLACEHOLDER */
+
+            <div className={styles.mapPlaceholder}>
+
+              <MapPin
+                strokeWidth={1.5}
+                aria-hidden="true"
+              />
+
+              <span className={styles.mapPlaceholderTitle}>
+                Encuéntranos en Camuñas
+              </span>
+
+              <p>
+                Para visualizar el mapa interactivo debes
+                permitir el contenido externo de Google Maps.
+              </p>
+
+              <button
+                type="button"
+                className={styles.button}
+                onClick={openSettings}
+                disabled={!isReady}
+                aria-haspopup="dialog"
+              >
+                CONFIGURAR COOKIES
+              </button>
+
+              <a
+                href={location.mapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.mapExternalLink}
+              >
+                Abrir directamente en Google Maps
+              </a>
+
+            </div>
+
+          )}
 
         </div>
 

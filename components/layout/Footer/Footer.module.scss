@@ -271,7 +271,7 @@
     }
   }
 
-  a {
+  a, button {
     font-family: $font-primary;
     font-size: 9px;
 
@@ -281,6 +281,7 @@
 
     &:hover {
       color: $color-burgundy;
+      text-decoration: none;
     }
   }
 }

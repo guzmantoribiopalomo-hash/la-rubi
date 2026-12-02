@@ -1,0 +1,105 @@
+@use "../../../styles/abstracts/variables" as *;
+
+/* ========================================
+   BASE
+======================================== */
+
+.base {
+  font-family: $font-primary;
+
+  cursor: pointer;
+
+  &:disabled {
+    cursor: default;
+  }
+
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+}
+
+/* ========================================
+   LINK VARIANT
+======================================== */
+
+.link {
+  display: inline-block;
+
+  margin: 0;
+  padding: 0;
+
+  background: none;
+  color: inherit;
+
+  border: none;
+
+  font: inherit;
+
+  text-align: inherit;
+  text-decoration: none;
+
+  transition: opacity 0.2s ease;
+
+  &:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
+/* ========================================
+   BUTTON VARIANT
+======================================== */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 44px;
+
+  padding: 0.85rem 1.75rem;
+
+  background-color: $color-burgundy;
+  color: $color-white;
+
+  border: 1px solid $color-burgundy;
+  border-radius: 50px;
+
+  font-size: 0.85rem;
+  font-weight: 600;
+
+  text-align: center;
+
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+
+  &:hover {
+    background-color: transparent;
+    color: $color-burgundy;
+  }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 767px) {
+  .button {
+    padding: 0.75rem 1.25rem;
+
+    font-size: 0.8rem;
+  }
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .link,
+  .button {
+    transition: none;
+  }
+}
