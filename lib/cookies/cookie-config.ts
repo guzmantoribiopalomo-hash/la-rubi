@@ -1,7 +1,7 @@
 import type {
   CookieCategoryConfig,
   CookiePreferences,
-} from "./cookieTypes";
+} from "./cookie-types";
 
 /* ========================================
    COOKIE STORAGE CONFIG
