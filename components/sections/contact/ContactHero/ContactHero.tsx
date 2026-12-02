@@ -241,7 +241,7 @@ export default function ContactHero() {
               className={styles.honeypot}
               aria-hidden="true"
             >
-              <label htmlFor="contact-website">
+              <label htmlFor="contact-company-fax">
                 Página web
               </label>
 
@@ -362,6 +362,36 @@ export default function ContactHero() {
                 disabled={isSubmitting}
                 className={styles.textarea}
               />
+            </div>
+
+            {/* INFORMACIÓN SOBRE PROTECCIÓN DE DATOS */}
+
+            <div className={styles.privacyNotice}>
+              <p>
+                <strong>Responsable:</strong> CAMUN IBERICA SL (NIF: B45523933).
+                <br />
+                <strong>Finalidad:</strong> gestionar y responder
+                a tu consulta y, si lo autorizas, enviarte
+                comunicaciones comerciales.
+                <br />
+                <strong>Legitimación:</strong> Interés legítimo, aplicación de medidas precontractuales y consentimiento para comunicaciones comerciales, según corresponda.
+                <br />
+                <strong>Destinatarios:</strong> Proveedores de servicios tecnológicos necesarios para gestionar las consultas y autoridades públicas cuando exista una obligación legal.
+                <br />
+                <strong>Derechos:</strong> acceso, rectificación,
+                supresión y demás derechos aplicables.
+                <br />
+                <strong>Información adicional:</strong>{" "}
+                <Link
+                  href="/politica-de-privacidad"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.legalLink}
+                >
+                  Política de privacidad
+                </Link>
+                .
+              </p>
             </div>
 
             {/* ========================================

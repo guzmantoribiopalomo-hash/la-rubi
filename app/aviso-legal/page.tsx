@@ -45,12 +45,18 @@ export default function LegalNoticePage() {
             </li>
 
             <li>
-              <strong>NIF:</strong> {legalData.taxId}
+              <strong>NIF:</strong>{" "}
+              {legalData.taxId}
             </li>
 
             <li>
               <strong>Domicilio fiscal:</strong>{" "}
               {legalData.legalAddress}
+            </li>
+
+            <li>
+              <strong>Dirección del establecimiento:</strong>{" "}
+              {legalData.establishmentAddress}
             </li>
 
             <li>
@@ -95,6 +101,13 @@ export default function LegalNoticePage() {
             contacto con Churrería La Rubí y solicitar
             información sobre la apertura de nuevos Puntos
             Rubí mediante los formularios habilitados.
+          </p>
+
+          <p>
+            El sitio web tiene carácter informativo y
+            de contacto, sin que permita actualmente
+            formalizar directamente contratos ni realizar
+            compras o pagos en línea.
           </p>
 
           <p>
@@ -150,7 +163,26 @@ export default function LegalNoticePage() {
               comunicaciones fraudulentas, abusivas o
               publicidad no solicitada.
             </li>
+
+            <li>
+              No utilizar mecanismos automatizados para
+              realizar envíos masivos o abusivos a través
+              de los formularios del sitio web.
+            </li>
+
+            <li>
+              No intentar acceder sin autorización a
+              sistemas, servicios o recursos restringidos
+              del sitio web.
+            </li>
           </ul>
+
+          <p>
+            El titular podrá adoptar medidas técnicas
+            proporcionadas para prevenir usos fraudulentos,
+            abusivos o contrarios a la legislación vigente,
+            incluyendo la limitación de solicitudes.
+          </p>
         </>
       ),
     },
@@ -164,7 +196,8 @@ export default function LegalNoticePage() {
             los textos, fotografías, ilustraciones, diseños,
             logotipos, elementos gráficos y código fuente,
             están protegidos por la normativa aplicable en
-            materia de propiedad intelectual e industrial.
+            materia de propiedad intelectual e industrial,
+            cuando corresponda.
           </p>
 
           <p>
@@ -177,13 +210,23 @@ export default function LegalNoticePage() {
             Queda prohibida su reproducción, distribución,
             transformación o comunicación pública sin la
             autorización correspondiente, salvo en los
-            supuestos permitidos por la legislación vigente.
+            supuestos permitidos por la legislación vigente
+            o por las licencias aplicables.
           </p>
 
           <p>
-            El acceso al sitio web no implica la cesión
-            de derechos de propiedad intelectual o
-            industrial al usuario.
+            Las marcas, herramientas, bibliotecas de software
+            y demás recursos pertenecientes a terceros
+            utilizados en el sitio web estarán sujetos a
+            sus respectivos derechos y condiciones de licencia.
+          </p>
+
+          <p>
+            El acceso al sitio web no implica por sí mismo
+            la cesión de derechos de propiedad intelectual
+            o industrial al usuario, sin perjuicio de los
+            derechos reconocidos por la legislación y las
+            licencias aplicables.
           </p>
         </>
       ),
@@ -208,10 +251,41 @@ export default function LegalNoticePage() {
           </p>
 
           <p>
+            Las solicitudes recibidas a través del
+            formulario de apertura de Puntos Rubí serán
+            objeto de valoración por las personas
+            responsables de su gestión.
+          </p>
+
+          <p>
+            La presentación de una solicitud no garantiza
+            su aceptación ni supone la adquisición de
+            derechos sobre la marca, el modelo de negocio
+            o la apertura de un establecimiento.
+          </p>
+
+          <p>
             La información publicada en el sitio web no
             sustituye la documentación precontractual
             exigible ni constituye por sí misma una oferta
             contractual vinculante de franquicia.
+          </p>
+
+          <p>
+            Las referencias a inversiones, resultados
+            económicos, rentabilidad u oportunidades
+            comerciales que, en su caso, se publiquen
+            deberán interpretarse atendiendo a sus
+            condiciones, circunstancias y limitaciones,
+            sin que constituyan por sí mismas una
+            garantía de resultados futuros.
+          </p>
+
+          <p>
+            La formalización de cualquier relación comercial
+            estará sujeta al cumplimiento de los requisitos
+            legales aplicables y a la correspondiente
+            documentación contractual.
           </p>
         </>
       ),
@@ -241,6 +315,20 @@ export default function LegalNoticePage() {
           </p>
 
           <p>
+            Churrería La Rubí adoptará medidas razonables
+            para proteger la seguridad del sitio web y
+            prevenir accesos no autorizados, actividades
+            fraudulentas y usos abusivos.
+          </p>
+
+          <p>
+            La utilización de servicios tecnológicos
+            proporcionados por terceros puede estar
+            condicionada por su disponibilidad y
+            funcionamiento.
+          </p>
+
+          <p>
             Las limitaciones de responsabilidad previstas
             en este aviso se aplicarán únicamente en la
             medida permitida por la legislación vigente,
@@ -252,12 +340,12 @@ export default function LegalNoticePage() {
     },
     {
       id: "enlaces-externos",
-      title: "Enlaces a sitios web de terceros",
+      title: "Enlaces y servicios de terceros",
       content: (
         <>
           <p>
-            El presente sitio web puede incluir enlaces
-            a páginas, plataformas y servicios gestionados
+            El presente sitio web incluye enlaces a
+            páginas, plataformas y servicios gestionados
             por terceros, como redes sociales o servicios
             de localización geográfica.
           </p>
@@ -273,6 +361,44 @@ export default function LegalNoticePage() {
             propias condiciones de uso y políticas de
             privacidad, por lo que se recomienda al usuario
             consultarlas antes de utilizar dichos servicios.
+          </p>
+
+          <h3>Google Maps</h3>
+
+          <p>
+            El sitio web incorpora un mapa interactivo
+            de Google Maps para facilitar la localización
+            del establecimiento de Churrería La Rubí.
+          </p>
+
+          <p>
+            Este contenido externo permanece bloqueado
+            hasta que el usuario autorice su activación
+            mediante el sistema de gestión del
+            consentimiento.
+          </p>
+
+          <p>
+            El usuario podrá consultar la dirección del
+            establecimiento o acceder voluntariamente
+            a Google Maps mediante un enlace externo
+            sin necesidad de habilitar el mapa integrado
+            en el sitio web.
+          </p>
+
+          <h3>Redes sociales</h3>
+
+          <p>
+            El sitio web contiene enlaces a perfiles
+            de Churrería La Rubí en redes sociales,
+            como Instagram.
+          </p>
+
+          <p>
+            Al acceder a estas plataformas, el usuario
+            estará sujeto a las condiciones de uso y
+            políticas de privacidad de los respectivos
+            proveedores.
           </p>
         </>
       ),
@@ -293,10 +419,25 @@ export default function LegalNoticePage() {
           </p>
 
           <p>
+            Los formularios disponibles en el sitio web
+            incorporan información relativa al tratamiento
+            de los datos personales facilitados por
+            los usuarios.
+          </p>
+
+          <p>
+            La autorización para recibir comunicaciones
+            comerciales es voluntaria e independiente
+            de la gestión de las consultas y solicitudes
+            realizadas a través de los formularios.
+          </p>
+
+          <p>
             Para obtener información detallada sobre las
             finalidades del tratamiento, su legitimación,
-            los plazos de conservación y los derechos de
-            los usuarios, puede consultar nuestra{" "}
+            los plazos de conservación, los destinatarios
+            de los datos y los derechos de los usuarios,
+            puede consultar nuestra{" "}
             <Link href="/politica-de-privacidad">
               Política de privacidad
             </Link>
@@ -307,14 +448,37 @@ export default function LegalNoticePage() {
     },
     {
       id: "cookies",
-      title: "Uso de cookies",
+      title: "Uso de cookies y tecnologías similares",
       content: (
         <>
           <p>
+            El sitio web utiliza tecnologías de
+            almacenamiento local para recordar las
+            preferencias de privacidad seleccionadas
+            por el usuario.
+          </p>
+
+          <p>
+            Asimismo, permite la activación de contenido
+            externo de Google Maps, previa autorización
+            del usuario mediante el sistema de gestión
+            del consentimiento.
+          </p>
+
+          <p>
+            El usuario podrá aceptar, rechazar o configurar
+            las categorías disponibles, así como modificar
+            o retirar posteriormente su consentimiento
+            mediante la opción de configuración de cookies
+            disponible en el pie de página del sitio web.
+          </p>
+
+          <p>
             La información relativa al uso de cookies y
-            tecnologías similares, así como a las opciones
-            disponibles para gestionar las preferencias
-            del usuario, se encuentra recogida en nuestra{" "}
+            tecnologías similares, sus finalidades y
+            duración, así como a las opciones disponibles
+            para gestionar las preferencias del usuario,
+            se encuentra recogida en nuestra{" "}
             <Link href="/politica-de-cookies">
               Política de cookies
             </Link>
@@ -339,6 +503,13 @@ export default function LegalNoticePage() {
             La versión actualizada estará disponible en
             esta misma página, junto con la fecha de su
             última revisión.
+          </p>
+
+          <p>
+            Las modificaciones se realizarán sin perjuicio
+            de los derechos adquiridos por los usuarios
+            y de las obligaciones de información que
+            resulten legalmente aplicables.
           </p>
         </>
       ),

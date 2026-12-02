@@ -4,6 +4,8 @@ import Link from "next/link";
 import LegalContent from "@/components/sections/legal/LegalContent/LegalContent";
 import { legalData } from "@/lib/legal/legal-data";
 
+import CookieSettingsButton from "@/components/cookies/cookie-settings-button/CookieSettingsButton";
+
 /* ========================================
    METADATA
 ======================================== */
@@ -26,10 +28,12 @@ export default function CookiePolicyPage() {
       content: (
         <>
           <p>
-            El sitio web de Churrería La Rubí puede utilizar
-            cookies y tecnologías similares para garantizar
-            su correcto funcionamiento y ofrecer determinados
-            servicios a los usuarios.
+            El sitio web de Churrería La Rubí utiliza
+            tecnologías de almacenamiento local para
+            gestionar las preferencias de privacidad
+            de los usuarios y, previa autorización,
+            permite la carga de contenidos externos
+            proporcionados por Google Maps.
           </p>
 
           <p>
@@ -63,9 +67,10 @@ export default function CookiePolicyPage() {
 
           <p>
             Existen otras tecnologías, como el almacenamiento
-            local del navegador, que pueden desempeñar
-            funciones similares a las cookies y a las que
-            también resulta aplicable esta política.
+            local del navegador (localStorage), que pueden
+            desempeñar funciones similares a las cookies
+            y a las que también resulta aplicable esta
+            política.
           </p>
         </>
       ),
@@ -151,9 +156,23 @@ export default function CookiePolicyPage() {
       content: (
         <>
           <p>
-            A continuación se detallan las cookies y
-            tecnologías de almacenamiento utilizadas
-            por el sitio web.
+            El sitio web dispone actualmente de dos
+            categorías de tecnologías de almacenamiento
+            y contenido externo.
+          </p>
+
+          <h3>Cookies y tecnologías necesarias</h3>
+
+          <p>
+            Permiten recordar las preferencias de privacidad
+            seleccionadas por el usuario mediante el
+            sistema de gestión del consentimiento.
+          </p>
+
+          <p>
+            Estas tecnologías son necesarias para respetar
+            las decisiones del usuario y no requieren
+            consentimiento previo para dicha finalidad.
           </p>
 
           <table>
@@ -169,28 +188,114 @@ export default function CookiePolicyPage() {
 
             <tbody>
               <tr>
-                <td>XXXXXXX</td>
-                <td>XXXXXXX</td>
-                <td>XXXXXXX</td>
-                <td>XXXXXXX</td>
-                <td>XXXXXXX</td>
+                <td>la-rubi-cookie-consent</td>
+                <td>Churrería La Rubí</td>
+                <td>
+                  Almacenar y recordar las preferencias
+                  de consentimiento del usuario.
+                </td>
+                <td>Técnica / localStorage</td>
+                <td>365 días de validez</td>
               </tr>
             </tbody>
           </table>
 
           <p>
-            Las cookies estrictamente necesarias para
-            prestar un servicio expresamente solicitado
-            por el usuario podrán utilizarse sin
-            consentimiento previo en los supuestos
-            previstos por la normativa aplicable.
+            Este registro contiene las preferencias
+            seleccionadas, la versión del sistema de
+            consentimiento y la fecha en la que se
+            registró la elección.
           </p>
 
           <p>
-            Las cookies no exentas del requisito de
-            consentimiento únicamente podrán activarse
-            después de que el usuario haya autorizado
-            su utilización.
+            Las preferencias tienen una validez máxima
+            de 365 días desde su registro. Transcurrido
+            dicho periodo, el sistema solicitará nuevamente
+            al usuario que configure sus preferencias
+            cuando vuelva a comprobar su validez.
+          </p>
+
+          <p>
+            El almacenamiento local del navegador no
+            dispone de una fecha de caducidad automática.
+            Su eliminación o renovación se gestiona
+            mediante el sistema de consentimiento del
+            sitio web o mediante las opciones del navegador.
+          </p>
+
+          <h3>Contenido externo</h3>
+
+          <p>
+            Esta categoría permite la carga del mapa
+            interactivo de Google Maps disponible en
+            la página de nuestro establecimiento.
+          </p>
+
+          <p>
+            El contenido externo permanece desactivado
+            por defecto y únicamente se carga cuando
+            el usuario autoriza expresamente esta
+            categoría.
+          </p>
+
+          <table>
+            <thead>
+              <tr>
+                <th>Servicio</th>
+                <th>Proveedor</th>
+                <th>Finalidad</th>
+                <th>Tipo</th>
+                <th>Duración</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Google Maps</td>
+                <td>Google</td>
+                <td>
+                  Mostrar un mapa interactivo con la
+                  ubicación de nuestro establecimiento.
+                </td>
+                <td>Contenido externo / terceros</td>
+                <td>
+                  Variable según las tecnologías
+                  utilizadas por el proveedor.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p>
+            Google Maps puede utilizar cookies y otras
+            tecnologías de almacenamiento propias del
+            proveedor. Puede consultar información
+            sobre su funcionamiento y duración en la{" "}
+            <a
+              href="https://policies.google.com/technologies/cookies?hl=es"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              información sobre cookies de Google
+            </a>
+            .
+          </p>
+
+          <h3>Cookies analíticas y publicitarias</h3>
+
+          <p>
+            Actualmente, Churrería La Rubí no tiene
+            habilitadas categorías propias de cookies
+            analíticas ni publicitarias en su sistema
+            de consentimiento.
+          </p>
+
+          <p>
+            En caso de incorporar servicios de análisis
+            o publicidad que requieran consentimiento,
+            se actualizará esta política y se solicitará
+            la autorización correspondiente antes de
+            su activación.
           </p>
         </>
       ),
@@ -200,33 +305,43 @@ export default function CookiePolicyPage() {
       title: "Servicios y cookies de terceros",
       content: (
         <>
-          <p>
-            El sitio web puede incorporar servicios
-            proporcionados por terceros para ofrecer
-            determinadas funcionalidades.
-          </p>
-
           <h3>Google Maps</h3>
 
           <p>
-            Churrería La Rubí incorpora servicios de
-            localización geográfica para facilitar
-            la ubicación de su establecimiento.
+            Churrería La Rubí incorpora un mapa interactivo
+            de Google Maps en la página de nuestro local
+            para facilitar la ubicación del establecimiento.
           </p>
 
           <p>
-            La carga de mapas interactivos de Google
-            puede implicar el tratamiento de datos
-            técnicos y de navegación, así como el
-            uso de cookies u otras tecnologías de
+            La carga de este servicio puede implicar
+            el tratamiento de datos técnicos y de
+            navegación, como la dirección IP, información
+            del navegador y del dispositivo, así como
+            el uso de cookies u otras tecnologías de
             almacenamiento.
           </p>
 
           <p>
-            Cuando estos servicios requieran el
-            consentimiento del usuario, su contenido
-            permanecerá bloqueado hasta que dicho
-            consentimiento haya sido otorgado.
+            El mapa interactivo permanece bloqueado
+            mientras el usuario no haya autorizado
+            la categoría de contenido externo mediante
+            el sistema de gestión del consentimiento.
+          </p>
+
+          <p>
+            Si el usuario rechaza esta categoría,
+            el sitio web mostrará un contenido alternativo
+            que permite acceder a la configuración
+            de cookies o abrir directamente Google Maps
+            mediante un enlace externo.
+          </p>
+
+          <p>
+            La autorización del contenido externo no
+            es necesaria para consultar la dirección,
+            el horario, los datos de contacto ni el
+            resto de los contenidos del sitio web.
           </p>
 
           <p>
@@ -257,11 +372,17 @@ export default function CookiePolicyPage() {
             </li>
           </ul>
 
-          <h3>Redes sociales</h3>
+          <h3>Enlaces externos y redes sociales</h3>
 
           <p>
             El sitio web contiene enlaces a plataformas
-            externas, como Instagram.
+            externas, como Instagram y Google Maps.
+          </p>
+
+          <p>
+            Estos enlaces permiten al usuario acceder
+            voluntariamente a los servicios de dichas
+            plataformas.
           </p>
 
           <p>
@@ -284,46 +405,58 @@ export default function CookiePolicyPage() {
       content: (
         <>
           <p>
-            Cuando el sitio web utilice cookies que
-            requieran consentimiento, el usuario podrá
-            gestionar sus preferencias mediante el
-            sistema de configuración habilitado.
+            El sitio web dispone de un sistema de gestión
+            del consentimiento que permite al usuario
+            seleccionar sus preferencias de privacidad
+            antes de activar contenidos externos que
+            requieran autorización.
           </p>
 
           <p>
-            El usuario dispondrá de las siguientes
-            opciones:
+            En su primera visita, o cuando las preferencias
+            almacenadas hayan perdido su validez, el
+            usuario podrá seleccionar una de las
+            siguientes opciones:
           </p>
 
           <ul>
             <li>
               <strong>Aceptar todas:</strong>{" "}
-              autorizar el uso de todas las categorías
-              de cookies disponibles.
+              autorizar todas las categorías disponibles,
+              incluyendo la carga de contenido externo.
             </li>
 
             <li>
               <strong>Rechazar todas:</strong>{" "}
-              impedir la activación de las cookies
-              que requieran consentimiento.
+              impedir la activación de las categorías
+              que requieran consentimiento, manteniendo
+              únicamente las tecnologías necesarias.
             </li>
 
             <li>
               <strong>Configurar:</strong>{" "}
               seleccionar individualmente las categorías
-              de cookies que desea autorizar.
+              disponibles que desea autorizar.
             </li>
           </ul>
 
           <p>
-            Las opciones de aceptación y rechazo estarán
-            disponibles de forma clara y accesible.
+            Las tecnologías necesarias permanecen
+            habilitadas exclusivamente para las
+            finalidades técnicas correspondientes.
+          </p>
+
+          <p>
+            Las preferencias del usuario se almacenan
+            localmente en su navegador y tienen una
+            validez máxima de 365 días.
           </p>
 
           <p>
             La mera navegación por el sitio web no
             constituye una aceptación válida del uso
-            de cookies que requieran consentimiento.
+            de cookies o tecnologías que requieran
+            consentimiento.
           </p>
         </>
       ),
@@ -341,8 +474,32 @@ export default function CookiePolicyPage() {
 
           <p>
             Para ello, podrá utilizar la opción de
-            configuración de cookies habilitada en
-            el sitio web.
+            configuración de cookies disponible en
+            el pie de página del sitio web o mediante
+            el siguiente botón.
+          </p>
+
+          <CookieSettingsButton variant="button" />
+
+          <p>
+            Cuando el usuario retire su autorización
+            para el contenido externo, el sitio web
+            dejará de mostrar el mapa interactivo
+            de Google Maps y bloqueará su carga
+            posterior mientras no vuelva a autorizarlo.
+          </p>
+
+          <p>
+            La retirada del consentimiento no implica
+            necesariamente la eliminación de las cookies
+            o tecnologías de almacenamiento que un
+            proveedor externo haya instalado previamente.
+          </p>
+
+          <p>
+            El usuario podrá eliminar dichas cookies
+            y datos almacenados mediante las opciones
+            de configuración de su navegador.
           </p>
 
           <p>
@@ -352,16 +509,10 @@ export default function CookiePolicyPage() {
           </p>
 
           <p>
-            El rechazo de determinadas cookies puede
-            limitar el acceso a algunas funcionalidades
-            opcionales, como la visualización de
-            contenidos externos.
+            El rechazo del contenido externo no impide
+            la navegación por el sitio web ni el acceso
+            a sus contenidos y formularios de contacto.
           </p>
-
-          {/* TODO:
-              Incorporar el botón de configuración
-              cuando implementemos el gestor de cookies.
-          */}
         </>
       ),
     },
@@ -373,8 +524,9 @@ export default function CookiePolicyPage() {
           <p>
             Además del sistema de configuración del
             sitio web, el usuario puede permitir,
-            bloquear o eliminar cookies mediante
-            las opciones de su navegador.
+            bloquear o eliminar cookies y otros datos
+            almacenados mediante las opciones de
+            su navegador.
           </p>
 
           <p>
@@ -426,6 +578,13 @@ export default function CookiePolicyPage() {
           </ul>
 
           <p>
+            Si el usuario elimina el almacenamiento
+            local asociado al sitio web, las preferencias
+            de consentimiento guardadas podrán perderse
+            y será necesario configurarlas nuevamente.
+          </p>
+
+          <p>
             La desactivación de determinadas cookies
             técnicas puede afectar al funcionamiento
             de algunos sitios web.
@@ -450,6 +609,20 @@ export default function CookiePolicyPage() {
             El responsable del tratamiento es{" "}
             <strong>{legalData.legalName}</strong>,
             titular de Churrería La Rubí.
+          </p>
+
+          <p>
+            La gestión de las preferencias de privacidad
+            tiene como finalidad respetar las decisiones
+            del usuario en relación con el uso de cookies
+            y tecnologías similares.
+          </p>
+
+          <p>
+            La activación de contenidos externos que
+            requieran consentimiento se realizará sobre
+            la base de la autorización otorgada por
+            el usuario.
           </p>
 
           <p>

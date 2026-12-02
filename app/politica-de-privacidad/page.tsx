@@ -90,6 +90,7 @@ export default function PrivacyPolicyPage() {
             <li>Correo electrónico.</li>
             <li>Teléfono, cuando se facilite.</li>
             <li>Información incluida en la consulta.</li>
+
             <li>
               Preferencias sobre comunicaciones comerciales.
             </li>
@@ -105,6 +106,7 @@ export default function PrivacyPolicyPage() {
             <li>Disponibilidad de fondos propios.</li>
             <li>Experiencia previa en restauración.</li>
             <li>Experiencia previa en franquicias.</li>
+
             <li>
               Preferencias sobre comunicaciones comerciales.
             </li>
@@ -117,6 +119,31 @@ export default function PrivacyPolicyPage() {
             determinados datos técnicos necesarios para su
             funcionamiento y seguridad, como la dirección IP,
             información del navegador y registros de acceso.
+          </p>
+
+          <p>
+            Estos datos podrán utilizarse para prevenir
+            solicitudes automatizadas, envíos de spam y
+            otros usos abusivos de los formularios.
+          </p>
+
+          <h3>Preferencias de privacidad</h3>
+
+          <p>
+            El sitio web almacena localmente en el navegador
+            las preferencias de consentimiento del usuario,
+            la fecha de su elección y la versión del sistema
+            de gestión del consentimiento.
+          </p>
+
+          <h3>Contenido externo de Google Maps</h3>
+
+          <p>
+            Cuando el usuario autorice la carga del mapa
+            interactivo de Google Maps, el proveedor podrá
+            recibir información técnica, como la dirección IP,
+            datos del navegador y del dispositivo, así como
+            utilizar cookies y otras tecnologías similares.
           </p>
 
           <p>
@@ -173,6 +200,18 @@ export default function PrivacyPolicyPage() {
             </li>
 
             <li>
+              Gestionar y respetar las preferencias de
+              privacidad y consentimiento seleccionadas
+              por el usuario.
+            </li>
+
+            <li>
+              Facilitar la localización del establecimiento
+              mediante la visualización del mapa interactivo
+              de Google Maps, previa autorización del usuario.
+            </li>
+
+            <li>
               Cumplir las obligaciones legales aplicables
               al responsable del tratamiento.
             </li>
@@ -202,11 +241,21 @@ export default function PrivacyPolicyPage() {
             <tbody>
               <tr>
                 <td>Gestión de consultas generales.</td>
+
                 <td>
                   Interés legítimo en atender las
-                  comunicaciones recibidas, o aplicación
-                  de medidas precontractuales cuando
-                  corresponda.
+                  comunicaciones recibidas
+                  (artículo 6.1.f del RGPD).
+                </td>
+              </tr>
+
+              <tr>
+                <td>Consultas de carácter precontractual.</td>
+
+                <td>
+                  Aplicación de medidas precontractuales
+                  a petición del interesado
+                  (artículo 6.1.b del RGPD).
                 </td>
               </tr>
 
@@ -214,17 +263,20 @@ export default function PrivacyPolicyPage() {
                 <td>
                   Solicitudes de apertura de Puntos Rubí.
                 </td>
+
                 <td>
                   Aplicación de medidas precontractuales
                   a petición del interesado, cuando
-                  proceda.
+                  proceda (artículo 6.1.b del RGPD).
                 </td>
               </tr>
 
               <tr>
                 <td>Comunicaciones comerciales.</td>
+
                 <td>
-                  Consentimiento del interesado.
+                  Consentimiento del interesado
+                  (artículo 6.1.a del RGPD).
                 </td>
               </tr>
 
@@ -232,8 +284,38 @@ export default function PrivacyPolicyPage() {
                 <td>
                   Seguridad y prevención de abusos.
                 </td>
+
                 <td>
-                  Interés legítimo del responsable.
+                  Interés legítimo del responsable en
+                  proteger el sitio web y sus servicios
+                  (artículo 6.1.f del RGPD).
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  Gestión de las preferencias de
+                  consentimiento.
+                </td>
+
+                <td>
+                  Cumplimiento de las obligaciones legales
+                  relacionadas con la gestión del
+                  consentimiento, cuando implique el
+                  tratamiento de datos personales
+                  (artículo 6.1.c del RGPD).
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  Visualización del mapa interactivo
+                  de Google Maps.
+                </td>
+
+                <td>
+                  Consentimiento del interesado
+                  (artículo 6.1.a del RGPD).
                 </td>
               </tr>
 
@@ -241,8 +323,10 @@ export default function PrivacyPolicyPage() {
                 <td>
                   Cumplimiento de obligaciones legales.
                 </td>
+
                 <td>
-                  Cumplimiento de una obligación legal.
+                  Cumplimiento de una obligación legal
+                  (artículo 6.1.c del RGPD).
                 </td>
               </tr>
             </tbody>
@@ -272,9 +356,10 @@ export default function PrivacyPolicyPage() {
           <ul>
             <li>
               <strong>Consultas de contacto:</strong>{" "}
-              durante el tiempo necesario para atender
-              y gestionar la consulta y, posteriormente,
-              durante el plazo de XXXXXXX.
+              durante el tiempo necesario para atender y
+              gestionar la consulta y, posteriormente,
+              durante un plazo máximo de 12 meses desde
+              su resolución.
             </li>
 
             <li>
@@ -283,14 +368,16 @@ export default function PrivacyPolicyPage() {
               </strong>{" "}
               durante el proceso de evaluación y gestión
               de la solicitud y, posteriormente, durante
-              el plazo de XXXXXXX.
+              un plazo máximo de 24 meses desde la última
+              comunicación con el interesado.
             </li>
 
             <li>
               <strong>
                 Comunicaciones comerciales:
               </strong>{" "}
-              hasta que el usuario retire su
+              mientras se mantenga la finalidad del
+              tratamiento y el usuario no retire su
               consentimiento o solicite la supresión
               de sus datos.
             </li>
@@ -303,7 +390,34 @@ export default function PrivacyPolicyPage() {
               la seguridad del servicio, establecido
               en XXXXXXX.
             </li>
+
+            <li>
+              <strong>
+                Preferencias de consentimiento:
+              </strong>{" "}
+              tendrán una validez máxima de 365 días
+              desde su registro, sin perjuicio de que
+              el usuario pueda modificarlas o eliminarlas
+              previamente.
+            </li>
+
+            <li>
+              <strong>
+                Datos tratados por Google Maps:
+              </strong>{" "}
+              estarán sujetos a los plazos de conservación
+              establecidos por el proveedor para los
+              tratamientos que este realice.
+            </li>
           </ul>
+
+          <p>
+            El almacenamiento local del navegador no
+            dispone de una fecha de caducidad automática.
+            La validez de las preferencias de consentimiento
+            se comprueba mediante el sistema de gestión
+            habilitado en el sitio web.
+          </p>
 
           <p>
             Una vez finalizados los plazos correspondientes,
@@ -339,10 +453,12 @@ export default function PrivacyPolicyPage() {
             <tbody>
               <tr>
                 <td>Vercel</td>
+
                 <td>
                   Alojamiento y funcionamiento del
                   sitio web.
                 </td>
+
                 <td>
                   <a
                     href="https://vercel.com/legal/privacy-policy"
@@ -356,10 +472,12 @@ export default function PrivacyPolicyPage() {
 
               <tr>
                 <td>Resend</td>
+
                 <td>
                   Envío de correos electrónicos
                   procedentes de los formularios.
                 </td>
+
                 <td>
                   <a
                     href="https://resend.com/legal/privacy-policy"
@@ -373,10 +491,12 @@ export default function PrivacyPolicyPage() {
 
               <tr>
                 <td>Upstash</td>
+
                 <td>
                   Seguridad, limitación de solicitudes
                   y prevención de spam.
                 </td>
+
                 <td>
                   <a
                     href="https://upstash.com/trust/privacy.pdf"
@@ -390,10 +510,14 @@ export default function PrivacyPolicyPage() {
 
               <tr>
                 <td>Google Maps</td>
+
                 <td>
-                  Visualización de la ubicación
-                  del establecimiento.
+                  Visualización del mapa interactivo
+                  con la ubicación del establecimiento,
+                  únicamente cuando el usuario autorice
+                  el contenido externo.
                 </td>
+
                 <td>
                   <a
                     href="https://policies.google.com/privacy?hl=es"
@@ -406,6 +530,21 @@ export default function PrivacyPolicyPage() {
               </tr>
             </tbody>
           </table>
+
+          <p>
+            Google Maps permanece desactivado por defecto.
+            Su contenido únicamente se carga cuando el
+            usuario autoriza la categoría de contenido
+            externo mediante el sistema de gestión del
+            consentimiento.
+          </p>
+
+          <p>
+            El usuario podrá retirar esta autorización
+            en cualquier momento mediante la opción de
+            configuración de cookies disponible en el
+            pie de página del sitio web.
+          </p>
 
           <p>
             Los proveedores que actúen como encargados
@@ -423,10 +562,15 @@ export default function PrivacyPolicyPage() {
 
           <p>
             El sitio web también contiene enlaces a
-            redes sociales, como Instagram. Al acceder
-            a dichas plataformas, el tratamiento de
-            los datos estará sujeto a sus propias
-            políticas de privacidad.
+            plataformas externas, como Instagram y
+            Google Maps.
+          </p>
+
+          <p>
+            Al acceder voluntariamente a dichas
+            plataformas mediante estos enlaces, el
+            tratamiento de los datos estará sujeto
+            a sus propias políticas de privacidad.
           </p>
         </>
       ),
@@ -483,6 +627,13 @@ export default function PrivacyPolicyPage() {
           </p>
 
           <p>
+            El consentimiento para recibir comunicaciones
+            comerciales es independiente de la gestión
+            de las consultas y solicitudes realizadas
+            mediante los formularios del sitio web.
+          </p>
+
+          <p>
             El usuario podrá retirar su consentimiento
             en cualquier momento mediante los mecanismos
             de baja incluidos en las comunicaciones
@@ -492,6 +643,13 @@ export default function PrivacyPolicyPage() {
 
           <p>
             <strong>{legalData.email}</strong>
+          </p>
+
+          <p>
+            La retirada del consentimiento para recibir
+            comunicaciones comerciales no afectará a la
+            gestión de las consultas o solicitudes
+            realizadas por el usuario.
           </p>
         </>
       ),
@@ -666,7 +824,16 @@ export default function PrivacyPolicyPage() {
 
           <p>
             La autorización para recibir comunicaciones
-            comerciales es opcional.
+            comerciales es opcional y no condiciona
+            el envío de los formularios.
+          </p>
+
+          <p>
+            Asimismo, la autorización para la carga
+            de contenido externo de Google Maps es
+            voluntaria y no condiciona el acceso a
+            los formularios ni al resto de contenidos
+            del sitio web.
           </p>
         </>
       ),
@@ -718,16 +885,48 @@ export default function PrivacyPolicyPage() {
       content: (
         <>
           <p>
-            El sitio web podrá utilizar cookies y otras
-            tecnologías similares para garantizar su
-            funcionamiento y ofrecer determinados
-            servicios.
+            El sitio web utiliza tecnologías de
+            almacenamiento local para recordar las
+            preferencias de privacidad del usuario.
+          </p>
+
+          <p>
+            Asimismo, incorpora contenido externo de
+            Google Maps para facilitar la localización
+            de nuestro establecimiento.
+          </p>
+
+          <p>
+            Este contenido permanece bloqueado hasta
+            que el usuario autorice expresamente su
+            activación mediante el sistema de gestión
+            del consentimiento.
+          </p>
+
+          <p>
+            El usuario podrá aceptar, rechazar o
+            configurar las categorías disponibles,
+            así como modificar o retirar posteriormente
+            su consentimiento.
+          </p>
+
+          <p>
+            Para modificar estas preferencias, el
+            usuario podrá utilizar la opción de
+            configuración de cookies disponible en
+            el pie de página del sitio web.
+          </p>
+
+          <p>
+            El rechazo del contenido externo no impide
+            la navegación por el sitio web ni el acceso
+            a los formularios de contacto.
           </p>
 
           <p>
             Para obtener información detallada sobre
-            las cookies utilizadas, sus finalidades
-            y las opciones de configuración disponibles,
+            las cookies utilizadas, sus finalidades,
+            duración y opciones de configuración,
             puede consultar nuestra{" "}
             <Link href="/politica-de-cookies">
               Política de cookies

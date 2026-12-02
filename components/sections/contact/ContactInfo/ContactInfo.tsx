@@ -19,6 +19,8 @@ const contactDetails = [
       "45720 Camuñas (Toledo)",
     ],
     icon: MapPin,
+    href: "https://www.google.com/maps/search/?api=1&query=Calle+Empedrada+13+45720+Camuñas+Toledo",
+    external: true,
   },
   {
     id: "hours",

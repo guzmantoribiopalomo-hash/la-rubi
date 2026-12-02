@@ -214,6 +214,20 @@
   min-width: 0;
 }
 
+.privacyNotice {
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: inherit;
+
+  p {
+    margin: 0;
+  }
+
+  strong {
+    font-weight: 600;
+  }
+}
+
 /* ========================================
    INPUTS
 ======================================== */
