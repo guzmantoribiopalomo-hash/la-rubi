@@ -23,7 +23,7 @@
 
   background-color: $color-white;
 
-  border-top: 2px solid $color-burgundy;
+  border-top: 2px solid $color-primary;
 
   box-shadow: 0 -4px 24px rgba(0, 0, 0, 0.1);
 
@@ -65,7 +65,7 @@
   width: 48px;
   height: 48px;
 
-  color: $color-burgundy;
+  color: $color-primary;
 
   svg {
     width: 100%;
@@ -82,7 +82,7 @@
 .title {
   margin: 0 0 0.5rem;
 
-  color: $color-burgundy;
+  color: $color-primary;
 
   font-family: $font-heading;
   font-size: 1.5rem;
@@ -105,7 +105,7 @@
 }
 
 .policyLink {
-  color: $color-burgundy;
+  color: $color-primary;
 
   font-family: $font-primary;
   font-size: 0.8rem;
@@ -121,7 +121,7 @@
   }
 
   &:focus-visible {
-    outline: 2px solid $color-burgundy;
+    outline: 2px solid $color-primary;
     outline-offset: 4px;
   }
 }
@@ -149,10 +149,10 @@
 
   padding: 0.75rem 1.25rem;
 
-  background-color: $color-burgundy;
+  background-color: $color-primary;
   color: $color-white;
 
-  border: 1px solid $color-burgundy;
+  border: 1px solid $color-primary;
   border-radius: 50px;
 
   font-family: $font-primary;
@@ -170,11 +170,11 @@
 
   &:hover {
     background-color: $color-white;
-    color: $color-burgundy;
+    color: $color-primary;
   }
 
   &:focus-visible {
-    outline: 2px solid $color-burgundy;
+    outline: 2px solid $color-primary;
     outline-offset: 4px;
   }
 }

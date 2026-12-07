@@ -64,7 +64,7 @@
   width: 40px;
   height: 40px;
 
-  color: $color-burgundy;
+  color: $color-primary;
 
   svg {
     width: 100%;
@@ -77,7 +77,7 @@
 
   margin: 0;
 
-  color: $color-burgundy;
+  color: $color-primary;
 
   font-family: $font-heading;
   font-size: 1.75rem;
@@ -99,7 +99,7 @@
   padding: 0;
 
   background-color: transparent;
-  color: $color-burgundy;
+  color: $color-primary;
 
   border: none;
   border-radius: 50%;
@@ -113,7 +113,7 @@
   }
 
   &:focus-visible {
-    outline: 2px solid $color-burgundy;
+    outline: 2px solid $color-primary;
     outline-offset: 3px;
   }
 }
@@ -164,7 +164,7 @@
 .categoryTitle {
   margin: 0 0 0.5rem;
 
-  color: $color-burgundy;
+  color: $color-primary;
 
   font-family: $font-primary;
   font-size: 0.95rem;
@@ -188,7 +188,7 @@
   padding: 0.5rem 0.75rem;
 
   background-color: $color-cream;
-  color: $color-burgundy;
+  color: $color-primary;
 
   border-radius: 6px;
 
@@ -223,7 +223,7 @@
   transition: background-color 0.2s ease;
 
   &:focus-visible {
-    outline: 2px solid $color-burgundy;
+    outline: 2px solid $color-primary;
     outline-offset: 4px;
   }
 }
@@ -247,9 +247,9 @@
 }
 
 .switchActive {
-  background-color: $color-burgundy;
+  background-color: $color-primary;
 
-  border-color: $color-burgundy;
+  border-color: $color-primary;
 
   .switchThumb {
     transform: translateX(20px);
@@ -265,7 +265,7 @@
 
   margin-bottom: 1.5rem;
 
-  color: $color-burgundy;
+  color: $color-primary;
 
   font-family: $font-primary;
   font-size: 0.8rem;
@@ -279,7 +279,7 @@
   }
 
   &:focus-visible {
-    outline: 2px solid $color-burgundy;
+    outline: 2px solid $color-primary;
     outline-offset: 3px;
   }
 }
@@ -306,10 +306,10 @@
 
   padding: 0.75rem 1rem;
 
-  background-color: $color-burgundy;
+  background-color: $color-primary;
   color: $color-white;
 
-  border: 1px solid $color-burgundy;
+  border: 1px solid $color-primary;
   border-radius: 50px;
 
   font-family: $font-primary;
@@ -326,11 +326,11 @@
 
   &:hover {
     background-color: $color-white;
-    color: $color-burgundy;
+    color: $color-primary;
   }
 
   &:focus-visible {
-    outline: 2px solid $color-burgundy;
+    outline: 2px solid $color-primary;
     outline-offset: 4px;
   }
 }

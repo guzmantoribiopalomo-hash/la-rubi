@@ -14,7 +14,7 @@ export default function HomeHistory() {
         {/* FOTOGRAFÍA HISTÓRICA */}
         <div className={styles.imageWrapper}>
           <Image
-            src="/images/home/history/history.webp"
+            src="/images/home/history/home-2.webp"
             alt="Recreación de una churrería tradicional elaborando churros artesanalmente"
             fill
             sizes="(max-width: 767px) 45vw, 40vw"

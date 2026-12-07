@@ -51,7 +51,7 @@
 
   letter-spacing: 0.5px;
 
-  color: $color-burgundy;
+  color: $color-primary;
 }
 
 .title {
@@ -64,7 +64,7 @@
   line-height: 1.05;
   letter-spacing: -1px;
 
-  color: $color-burgundy;
+  color: $color-primary;
 }
 
 .description {
@@ -152,9 +152,9 @@
   border: 2px solid $color-cream;
   border-radius: 50%;
 
-  background-color: $color-burgundy;
+  background-color: $color-primary;
 
-  box-shadow: 0 0 0 1px $color-burgundy;
+  box-shadow: 0 0 0 1px $color-primary;
 }
 
 /* ========================================
@@ -186,7 +186,7 @@
 
   line-height: 1.2;
 
-  color: $color-burgundy;
+  color: $color-primary;
 }
 
 /* ========================================

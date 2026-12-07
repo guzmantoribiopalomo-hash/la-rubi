@@ -91,7 +91,7 @@
 
   letter-spacing: 0.5px;
 
-  color: $color-burgundy;
+  color: $color-primary;
 }
 
 .title {
@@ -104,7 +104,7 @@
   line-height: 0.98;
   letter-spacing: -2px;
 
-  color: $color-burgundy;
+  color: $color-primary;
 
   strong {
     font-weight: 700;
@@ -147,7 +147,7 @@
 
   padding: 0.8rem 1.4rem;
 
-  border: 2px solid $color-burgundy;
+  border: 2px solid $color-primary;
   border-radius: 50px;
 
   font-family: $font-primary;
@@ -168,7 +168,7 @@
 }
 
 .primaryButton {
-  background-color: $color-burgundy;
+  background-color: $color-primary;
   color: $color-white;
 
   &:hover {
@@ -179,10 +179,10 @@
 
 .secondaryButton {
   background-color: rgba(250, 247, 223, 0.85);
-  color: $color-burgundy;
+  color: $color-primary;
 
   &:hover {
-    background-color: $color-burgundy;
+    background-color: $color-primary;
     color: $color-white;
   }
 }

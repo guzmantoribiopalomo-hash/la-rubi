@@ -81,7 +81,7 @@
   display: inline-block;
   margin-bottom: 20px;
 
-  color: $color-burgundy;
+  color: $color-primary;
 
   font-family: $font-primary;
   font-size: 12px;
@@ -93,7 +93,7 @@
 .title {
   margin: 0;
 
-  color: $color-burgundy;
+  color: $color-primary;
 
   font-family: $font-heading;
   font-size: clamp(52px, 5vw, 76px);
@@ -126,10 +126,10 @@
   min-height: 52px;
   padding: 14px 28px;
 
-  border: 2px solid $color-burgundy;
+  border: 2px solid $color-primary;
   border-radius: 50px;
 
-  background-color: $color-burgundy;
+  background-color: $color-primary;
   color: $color-white;
 
   font-family: $font-primary;
@@ -150,7 +150,7 @@
   }
 
   &:focus-visible {
-    outline: 3px solid $color-burgundy;
+    outline: 3px solid $color-primary;
     outline-offset: 4px;
   }
 

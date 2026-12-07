@@ -21,27 +21,27 @@ import styles from "./HomeInstagram.module.scss";
 const instagramImages = [
   {
     id: 1,
-    image: "/images/home/instagram/instagram-01.webp",
+    image: "/images/home/instagram/home-6-1.webp",
     alt: "Elaboración artesanal de churros La Rubí",
   },
   {
     id: 2,
-    image: "/images/home/instagram/instagram-02.webp",
+    image: "/images/home/instagram/home-6-2.webp",
     alt: "Chocolate caliente de Churrería La Rubí",
   },
   {
     id: 3,
-    image: "/images/home/instagram/instagram-03.webp",
+    image: "/images/home/instagram/home-6-3.webp",
     alt: "Especialidades artesanales de La Rubí",
   },
   {
     id: 4,
-    image: "/images/home/instagram/instagram-04.webp",
+    image: "/images/home/instagram/home-6-4.webp",
     alt: "Fachada de Churrería La Rubí",
   },
   {
     id: 5,
-    image: "/images/home/instagram/instagram-05.webp",
+    image: "/images/home/instagram/home-6-5.webp",
     alt: "Interior de Churrería La Rubí",
   },
 ];

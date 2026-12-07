@@ -3,7 +3,7 @@ export const legalData = {
   legalName: "CAMUN IBERICA SL",
   taxId: "B45523933",
   legalAddress: "Calle Empedrada, 13, 45720 Camuñas (Toledo)",
-  email: "info@churrerialarubi",
+  email: "info@churrerialarubi.com",
   phone: "667474482",
   domain: "churrerialarubi",
   registry: "XXXXXXX",

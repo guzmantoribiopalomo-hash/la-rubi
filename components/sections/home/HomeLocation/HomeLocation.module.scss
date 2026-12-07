@@ -52,7 +52,7 @@
   font-size: 1rem;
   font-weight: 700;
 
-  color: $color-burgundy;
+  color: $color-primary;
 }
 
 .title {
@@ -65,7 +65,7 @@
   line-height: 1.05;
   letter-spacing: -1px;
 
-  color: $color-burgundy;
+  color: $color-primary;
 }
 
 .description {
@@ -92,10 +92,10 @@
   min-height: 42px;
   padding: 0.7rem 1.4rem;
 
-  border: 2px solid $color-burgundy;
+  border: 2px solid $color-primary;
   border-radius: 50px;
 
-  color: $color-burgundy;
+  color: $color-primary;
   background-color: transparent;
 
   font-family: $font-primary;
@@ -111,7 +111,7 @@
     transform 0.2s ease;
 
   &:hover {
-    background-color: $color-burgundy;
+    background-color: $color-primary;
     color: $color-white;
     transform: translateY(-2px);
   }

@@ -17,7 +17,7 @@
 
   overflow: hidden;
 
-  background-color: $color-burgundy;
+  background-color: $color-primary;
   color: $color-cream;
 }
 
@@ -269,7 +269,7 @@
   }
 
   &:focus-visible {
-    border-color: $color-burgundy;
+    border-color: $color-primary;
 
     box-shadow: 0 0 0 3px rgba(250, 247, 223, 0.45);
   }
@@ -333,7 +333,7 @@
 
   margin: 0.1rem 0 0;
 
-  accent-color: $color-burgundy;
+  accent-color: $color-primary;
 
   cursor: pointer;
 
@@ -386,7 +386,7 @@
   border: 2px solid $color-cream;
   border-radius: 50px;
 
-  background-color: $color-burgundy;
+  background-color: $color-primary;
   color: $color-white;
 
   font-family: $font-primary;
@@ -411,7 +411,7 @@
 
   &:hover:not(:disabled) {
     background-color: $color-cream;
-    color: $color-burgundy;
+    color: $color-primary;
 
     transform: translateY(-2px);
 

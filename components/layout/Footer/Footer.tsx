@@ -44,7 +44,7 @@ export default function Footer() {
             aria-label="Churrería La Rubí - Inicio"
           >
             <Image
-              src="/images/brand/logo-la-rubi.png"
+              src="/images/global/la-rubi-logo-no-text.webp"
               alt="Churrería La Rubí"
               width={150}
               height={70}

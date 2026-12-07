@@ -27,7 +27,7 @@ const location = {
 
   phone: "667474482",
 
-  email: "info@churrerialarubi",
+  email: "info@churrerialarubi.com",
 
   instagram: "@churrerialarubi",
   instagramUrl: "https://www.instagram.com/churrerialarubi/",

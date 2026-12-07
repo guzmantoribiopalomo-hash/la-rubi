@@ -41,9 +41,9 @@ const contactDetails = [
   {
     id: "email",
     label: "Email",
-    lines: ["info@churrerialarubi"],
+    lines: ["info@churrerialarubi.com"],
     icon: Mail,
-    href: "mailto:info@churrerialarubi",
+    href: "mailto:info@churrerialarubi.com",
   },
   {
     id: "instagram",

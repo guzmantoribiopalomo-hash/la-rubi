@@ -23,25 +23,25 @@ const products = [
     id: 1,
     name: "Churros artesanos",
     description: "Crujientes por fuera y tiernos por dentro.",
-    image: "/images/home/products/products-churros.webp",
+    image: "/images/home/products/home-3-1.webp",
   },
   {
     id: 2,
     name: "Chocolate",
     description: "Cacao de alta calidad con sabor intenso.",
-    image: "/images/home/products/products-chocolate.webp",
+    image: "/images/home/products/home-3-2.webp",
   },
   {
     id: 3,
     name: "Cafés y bebidas",
     description: "La combinación perfecta para cualquier momento.",
-    image: "/images/home/products/products-cafes.webp",
+    image: "/images/home/products/home-3-3.webp",
   },
   {
     id: 4,
     name: "Especialidades",
     description: "Nuestros churros y chocolate, una experiencia completa.",
-    image: "/images/home/products/products-especialidades.webp",
+    image: "/images/home/products/home-3-4.webp",
   },
 ];
 
