@@ -57,7 +57,7 @@ export default function HomeHistory() {
         {/* ILUSTRACIÓN CORPORATIVA */}
         <div className={styles.pet01Wrapper}>
           <Image
-            src="/images/home/history/pet01.webp"
+            src="/images/global/la-rubi-pet-1.png"
             alt=""
             fill
             sizes="25vw"

@@ -225,7 +225,7 @@ export default function FranchiseApplicationForm() {
             ILUSTRACIÓN
         ======================================== */}
 
-        <div className={styles.illustration}>
+        {/*<div className={styles.illustration}>
           <Image
             src="/images/contact/info/contacto-2.webp"
             alt="Ilustración de la fachada de Churrería La Rubí"
@@ -233,7 +233,7 @@ export default function FranchiseApplicationForm() {
             sizes="(max-width: 1024px) 0px, 35vw"
             className={styles.illustrationImage}
           />
-        </div>
+        </div>*/}
 
         {/* ========================================
             CONTENIDO

@@ -73,7 +73,7 @@ export default function HistoryOrigins() {
 
           <div className={styles.mascotImage}>
             <Image
-              src="/images/history/origins/nuestra-historia-2-2.webp"
+              src="/images/global/la-rubi-pet-1.png"
               alt=""
               fill
               sizes="(max-width: 767px) 130px, 200px"

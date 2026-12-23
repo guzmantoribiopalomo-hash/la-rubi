@@ -12,21 +12,21 @@ const ingredients = [
     name: "Harina de trigo",
     description:
       "Harina de máxima pureza, base de una textura única, ligera, crujiente y homogénea.",
-    image: "/images/products/tradition/productos-3-1.webp",
+    image: "/images/global/la-rubi-pet-2.svg",
   },
   {
     id: 2,
     name: "Aceite de girasol",
     description:
       "Aceite alto oleico, ideal para fritura profesional. Mayor durabilidad y un resultado más saludable.",
-    image: "/images/products/tradition/productos-3-2.webp",
+    image: "/images/global/la-rubi-pet-3.svg",
   },
   {
     id: 3,
     name: "Chocolate",
     description:
       "Cacao de alta calidad, con textura densa y un sabor intenso.",
-    image: "/images/products/tradition/productos-3-3.webp",
+    image: "/images/global/la-rubi-pet-4.svg",
   },
 ];
 

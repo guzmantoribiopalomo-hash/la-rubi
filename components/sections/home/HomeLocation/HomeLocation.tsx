@@ -4,9 +4,9 @@ import Link from "next/link";
 import styles from "./HomeLocation.module.scss";
 
 const locationImages = {
-  interior: "/images/home/location/location-interior.webp",
-  exterior: "/images/home/location/location-exterior.webp",
-  detail: "/images/home/location/location-detail.webp",
+  interior: "/images/home/location/home-4-1.webp",
+  exterior: "/images/home/location/home-4-2.webp",
+  detail: "/images/home/location/home-4-3.webp",
 };
 
 export default function HomeLocation() {

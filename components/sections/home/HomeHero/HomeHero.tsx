@@ -8,11 +8,11 @@ export default function HomeHero() {
       <picture className={styles.background}>
         <source
           media="(max-width: 767px)"
-          srcSet="/images/home/hero/hero-mobile.webp"
+          srcSet="/images/home/hero/home-1B.webp"
         />
 
         <img
-          src="/images/home/hero/hero-desktop.webp"
+          src="/images/home/hero/home-1A.webp"
           alt=""
           className={styles.backgroundImage}
           fetchPriority="high"

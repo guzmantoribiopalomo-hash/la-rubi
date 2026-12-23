@@ -83,7 +83,7 @@ export default function FranchiseRequirements() {
         <div className={styles.visual}>
           <div className={styles.imageWrapper}>
             <Image
-              src="/images/home/history/pet01.webp"
+              src="/images/global/la-rubi-pet-1.png"
               alt="Ilustración artesanal de una aceitera tradicional de La Rubí"
               fill
               sizes="(max-width: 767px) 220px, (max-width: 1199px) 180px, 240px"
@@ -91,7 +91,7 @@ export default function FranchiseRequirements() {
             />
           </div>
 
-          <div
+          {/*<div
             className={styles.handwritten}
             aria-hidden="true"
           >
@@ -122,7 +122,7 @@ export default function FranchiseRequirements() {
                 strokeLinejoin="round"
               />
             </svg>
-          </div>
+          </div>*/}
         </div>
 
       </div>

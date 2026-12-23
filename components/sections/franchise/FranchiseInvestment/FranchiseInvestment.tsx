@@ -14,7 +14,7 @@ const investmentItems = [
     value: "Desde 10.000 €",
     description:
       "Equipamiento, formación inicial y apoyo en la apertura.",
-    image: "/images/franchise/investment/franquicias-3-1.webp",
+    image: "/images/global/la-rubi-pet-2.svg",
     imageAlt: "Ilustración artesanal de una taza de café con granos",
   },
   {
@@ -23,7 +23,7 @@ const investmentItems = [
     value: "Desde 4.000 €",
     description:
       "Acceso a la marca, know-how, formación y acompañamiento continuo.",
-    image: "/images/franchise/investment/franquicias-3-2.webp",
+    image: "/images/global/la-rubi-pet-3.svg",
     imageAlt: "Ilustración artesanal de rosquillas",
   },
   {
@@ -32,7 +32,7 @@ const investmentItems = [
     value: "Cuota fija mensual",
     description:
       "Un modelo justo, alineado con tu crecimiento.",
-    image: "/images/franchise/investment/franquicias-3-3.webp",
+    image: "/images/global/la-rubi-pet-4.svg",
     imageAlt: "Ilustración artesanal de pan y espigas de trigo",
   },
 ];

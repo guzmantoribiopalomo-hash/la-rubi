@@ -10,7 +10,7 @@ export default function FranchiseApplicationHero() {
     >
       <div className={styles.background}>
         <Image
-          src="/images/franchise-application/hero/abre-tu-franquicia-1A.webp"
+          src="/images/home/hero/home-1A.webp"
           alt=""
           fill
           priority
@@ -19,7 +19,7 @@ export default function FranchiseApplicationHero() {
         />
 
         <Image
-          src="/images/franchise-application/hero/abre-tu-franquicia-1B.webp"
+          src="/images/home/hero/home-1B.webp"
           alt=""
           fill
           priority

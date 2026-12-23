@@ -31,12 +31,12 @@ const products = [
     description: "Cacao de alta calidad con sabor intenso.",
     image: "/images/home/products/home-3-2.webp",
   },
-  {
+  /*{
     id: 3,
     name: "Cafés y bebidas",
     description: "La combinación perfecta para cualquier momento.",
     image: "/images/home/products/home-3-3.webp",
-  },
+  },*/
   {
     id: 4,
     name: "Especialidades",

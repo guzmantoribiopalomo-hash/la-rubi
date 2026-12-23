@@ -101,7 +101,7 @@ export default function LocalValues() {
 
           <div className={styles.mascotImage}>
             <Image
-              src="/images/home/history/pet01.webp"
+              src="/images/global/la-rubi-pet-1.png"
               alt="Mascota de Churrería La Rubí"
               fill
               sizes="(max-width: 767px) 90px, 140px"
