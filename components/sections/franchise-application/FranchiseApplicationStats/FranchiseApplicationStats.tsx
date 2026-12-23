@@ -21,17 +21,17 @@ import styles from "./FranchiseApplicationStats.module.scss";
 
 const investment = [
   {
-    image: "/images/franchise-application/stats/abre-tu-franquicia-2-4.webp",
+    image: "/images/global/la-rubi-pet-2.svg",
     title: "Inversión necesaria",
     value: "Desde 10.000 €",
   },
   {
-    image: "/images/franchise-application/stats/abre-tu-franquicia-2-5.webp",
+    image: "/images/global/la-rubi-pet-3.svg",
     title: "Canon de entrada",
     value: "4.000 €",
   },
   {
-    image: "/images/franchise-application/stats/abre-tu-franquicia-2-6.webp",
+    image: "/images/global/la-rubi-pet-4.svg",
     title: "Royalty",
     value: "Cuota fija mensual",
   },

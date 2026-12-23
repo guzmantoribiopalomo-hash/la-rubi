@@ -42,7 +42,7 @@
   line-height: 1.08;
   letter-spacing: -0.5px;
 
-  color: $color-burgundy;
+  color: $color-primary;
 }
 
 /* ========================================
@@ -96,7 +96,7 @@
   border-radius: 0;
 
   background: transparent;
-  color: $color-burgundy;
+  color: $color-primary;
 
   text-align: left;
 
@@ -109,7 +109,7 @@
   }
 
   &:focus-visible {
-    outline: 2px solid $color-burgundy;
+    outline: 2px solid $color-primary;
     outline-offset: 3px;
   }
 }
@@ -145,7 +145,7 @@
 
   flex: 0 0 28px;
 
-  color: $color-burgundy;
+  color: $color-primary;
 }
 
 .icon {
@@ -196,7 +196,7 @@
   }
 
   .questionText {
-    color: $color-burgundy;
+    color: $color-primary;
   }
 }
 

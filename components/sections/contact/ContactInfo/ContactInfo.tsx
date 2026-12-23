@@ -41,9 +41,9 @@ const contactDetails = [
   {
     id: "email",
     label: "Email",
-    lines: ["info@churrerialarubi"],
+    lines: ["info@churrerialarubi.com"],
     icon: Mail,
-    href: "mailto:info@churrerialarubi",
+    href: "mailto:info@churrerialarubi.com",
   },
   {
     id: "instagram",
@@ -145,7 +145,7 @@ export default function ContactInfo() {
 
         {/* RIGHT COLUMN */}
 
-        <div className={styles.visual}>
+        {/*<div className={styles.visual}>
           <div className={styles.imageWrapper}>
             <Image
               src="/images/contact/info/contacto-2.webp"
@@ -187,7 +187,7 @@ export default function ContactInfo() {
               />
             </svg>
           </div>
-        </div>
+        </div>*/}
 
       </div>
     </section>

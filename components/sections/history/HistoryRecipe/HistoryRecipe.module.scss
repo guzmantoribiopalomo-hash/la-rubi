@@ -87,7 +87,7 @@
 
   letter-spacing: 0.5px;
 
-  color: $color-burgundy;
+  color: $color-primary;
 }
 
 .title {
@@ -100,7 +100,7 @@
   line-height: 1.05;
   letter-spacing: -1px;
 
-  color: $color-burgundy;
+  color: $color-primary;
 }
 
 .description {
@@ -132,11 +132,11 @@
 
   padding: 0.7rem 1.4rem;
 
-  border: 2px solid $color-burgundy;
+  border: 2px solid $color-primary;
   border-radius: 50px;
 
   color: $color-white;
-  background-color: $color-burgundy;
+  background-color: $color-primary;
 
   font-family: $font-primary;
   font-size: 0.7rem;
@@ -152,13 +152,13 @@
 
   &:hover {
     background-color: transparent;
-    color: $color-burgundy;
+    color: $color-primary;
 
     transform: translateY(-2px);
   }
 
   &:focus-visible {
-    outline: 3px solid $color-burgundy;
+    outline: 3px solid $color-primary;
     outline-offset: 4px;
   }
 
@@ -238,7 +238,7 @@
 
   line-height: 1.3;
 
-  color: $color-burgundy;
+  color: $color-primary;
 }
 
 .ingredientDescription {

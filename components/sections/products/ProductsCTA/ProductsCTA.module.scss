@@ -18,7 +18,7 @@
   overflow: hidden;
   isolation: isolate;
 
-  background-color: $color-burgundy;
+  background-color: $color-primary;
 }
 
 /* ========================================
@@ -72,8 +72,8 @@
 
   background: linear-gradient(
     90deg,
-    $color-burgundy 0%,
-    $color-burgundy 55%,
+    $color-primary 0%,
+    $color-primary 55%,
     rgba(153, 13, 37, 0.85) 64%,
     rgba(153, 13, 37, 0.25) 75%,
     transparent 85%
@@ -205,7 +205,7 @@
   border-radius: 50px;
 
   background-color: $color-cream;
-  color: $color-burgundy;
+  color: $color-primary;
 
   font-family: $font-primary;
   font-size: 0.7rem;
@@ -230,7 +230,7 @@
 
   &:hover {
     background-color: $color-white;
-    color: $color-burgundy;
+    color: $color-primary;
 
     transform: translateY(-2px);
 
@@ -383,7 +383,7 @@
   .overlay {
     background: linear-gradient(
       90deg,
-      $color-burgundy 0%,
+      $color-primary 0%,
       rgba(153, 13, 37, 0.98) 45%,
       rgba(153, 13, 37, 0.75) 70%,
       rgba(153, 13, 37, 0.2) 100%
@@ -433,8 +433,8 @@
 .overlay {
   background: linear-gradient(
     180deg,
-    $color-burgundy 0%,
-    $color-burgundy 40%,
+    $color-primary 0%,
+    $color-primary 40%,
     rgba(153, 13, 37, 0.85) 65%,
     transparent 100%
   );

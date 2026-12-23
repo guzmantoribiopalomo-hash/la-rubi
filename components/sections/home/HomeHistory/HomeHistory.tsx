@@ -14,7 +14,7 @@ export default function HomeHistory() {
         {/* FOTOGRAFÍA HISTÓRICA */}
         <div className={styles.imageWrapper}>
           <Image
-            src="/images/home/history/history.webp"
+            src="/images/home/history/home-2.webp"
             alt="Recreación de una churrería tradicional elaborando churros artesanalmente"
             fill
             sizes="(max-width: 767px) 45vw, 40vw"
@@ -57,7 +57,7 @@ export default function HomeHistory() {
         {/* ILUSTRACIÓN CORPORATIVA */}
         <div className={styles.pet01Wrapper}>
           <Image
-            src="/images/home/history/pet01.webp"
+            src="/images/global/la-rubi-pet-1.png"
             alt=""
             fill
             sizes="25vw"

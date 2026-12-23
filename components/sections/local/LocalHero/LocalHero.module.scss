@@ -128,7 +128,7 @@
 
   letter-spacing: 0.6px;
 
-  color: $color-burgundy;
+  color: $color-primary;
 }
 
 /* ========================================
@@ -145,7 +145,7 @@
   line-height: 0.98;
   letter-spacing: -1.5px;
 
-  color: $color-burgundy;
+  color: $color-primary;
 }
 
 /* ========================================
@@ -191,7 +191,7 @@
 
   padding: 0.75rem 1.5rem;
 
-  border: 2px solid $color-burgundy;
+  border: 2px solid $color-primary;
   border-radius: 50px;
 
   font-family: $font-primary;
@@ -218,7 +218,7 @@
   }
 
   &:focus-visible {
-    outline: 3px solid $color-burgundy;
+    outline: 3px solid $color-primary;
     outline-offset: 4px;
   }
 }
@@ -228,12 +228,12 @@
 ======================================== */
 
 .primaryButton {
-  background-color: $color-burgundy;
+  background-color: $color-primary;
   color: $color-white;
 
   &:hover {
     background-color: $color-white;
-    color: $color-burgundy;
+    color: $color-primary;
   }
 }
 
@@ -243,10 +243,10 @@
 
 .secondaryButton {
   background-color: transparent;
-  color: $color-burgundy;
+  color: $color-primary;
 
   &:hover {
-    background-color: $color-burgundy;
+    background-color: $color-primary;
     color: $color-white;
   }
 }
@@ -490,21 +490,21 @@
   }
 
   .primaryButton {
-    background-color: $color-burgundy;
+    background-color: $color-primary;
     color: $color-white;
 
-    border-color: $color-burgundy;
+    border-color: $color-primary;
   }
 
   .secondaryButton {
     background-color: $color-cream;
-    color: $color-burgundy;
+    color: $color-primary;
 
     border-color: $color-cream;
 
     &:hover {
       background-color: $color-white;
-      color: $color-burgundy;
+      color: $color-primary;
     }
   }
 

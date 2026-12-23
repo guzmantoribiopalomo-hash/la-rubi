@@ -59,7 +59,7 @@ export default function Header() {
             onClick={closeMenu}
         >
             <Image
-                src="/images/brand/logo-la-rubi.png"
+                src="/images/global/la-rubi-logo-no-text.webp"
                 alt="Churrería La Rubí"
                 width={220}
                 height={80}

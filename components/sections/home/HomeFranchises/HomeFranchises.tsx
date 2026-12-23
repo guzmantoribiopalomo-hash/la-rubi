@@ -53,15 +53,15 @@ export default function HomeFranchises() {
     >
       {/* BACKGROUND */}
 
-      <div className={styles.background}>
+      {/*<div className={styles.background}>
         <Image
-          src="/images/home/franchises/franchises-bg.webp"
+          src="/images/home/franchises/home-5.webp"
           alt=""
           fill
           sizes="100vw"
           className={styles.backgroundImage}
         />
-      </div>
+      </div>*/}
 
       <div className={styles.container}>
 

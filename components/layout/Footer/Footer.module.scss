@@ -10,7 +10,7 @@
 
   background-color: $color-cream;
 
-  border-top: 3px solid $color-burgundy;
+  border-top: 3px solid $color-primary;
   border-radius: 0 0 18px 18px;
 
   overflow: hidden;
@@ -124,14 +124,14 @@
     width: 0;
     height: 2px;
 
-    background-color: $color-burgundy;
+    background-color: $color-primary;
 
     transition: width $transition-default;
   }
 
   &:hover,
   &.active {
-    color: $color-burgundy;
+    color: $color-primary;
 
     &::after {
       width: 100%;
@@ -160,7 +160,7 @@
     width: 28px;
     height: 28px;
 
-    color: $color-burgundy;
+    color: $color-primary;
 
     transition: transform $transition-default;
 
@@ -196,7 +196,7 @@
 
   padding: 0.8rem 1.2rem;
 
-  background-color: $color-burgundy;
+  background-color: $color-primary;
   color: $color-white;
 
   border-radius: 50px;
@@ -280,7 +280,7 @@
     transition: color $transition-default;
 
     &:hover {
-      color: $color-burgundy;
+      color: $color-primary;
       text-decoration: none;
     }
   }

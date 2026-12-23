@@ -24,14 +24,14 @@ const products = [
     image: "/images/products/categories/productos-2-2.webp",
     /*href: "/productos/chocolate",*/
   },
-  {
+  /*{
     id: 3,
     name: "Cafés y bebidas",
     description:
       "Cafés seleccionados y bebidas para disfrutar en cualquier momento del día.",
     image: "/images/products/categories/productos-2-3.webp",
-    /*href: "/productos/cafes-y-bebidas",*/
-  },
+    /*href: "/productos/cafes-y-bebidas",
+  },*/
   {
     id: 4,
     name: "Especialidades",
@@ -87,7 +87,7 @@ export default function ProductsCategories() {
 
           <div className={styles.mascotWrapper}>
             <Image
-              src="/images/home/history/pet01.webp"
+              src="/images/global/la-rubi-pet-1.png"
               alt="Mascota de La Rubí"
               fill
               sizes="(max-width: 767px) 100px, 160px"
