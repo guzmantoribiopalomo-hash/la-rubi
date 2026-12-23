@@ -21,8 +21,8 @@ export const navigation: NavigationItem[] = [
     href: "/nuestro-local",
   },
   {
-    label: "Franquicias",
-    href: "/franquicias",
+    label: "Punto Rubí",
+    href: "/punto-rubi",
   },
   {
     label: "Contacto",
@@ -31,6 +31,6 @@ export const navigation: NavigationItem[] = [
 ];
 
 export const franchiseCTA: NavigationItem = {
-  label: "Abre tu franquicia",
-  href: "/abre-tu-franquicia",
+  label: "Abre tu punto Rubí",
+  href: "/abre-tu-punto-rubi",
 };

@@ -4,7 +4,7 @@
 
 :root {
   --color-cream: #{$color-cream};
-  --color-burgundy: #{$color-burgundy};
+  --color-burgundy: #{$color-primary};
   --color-brown: #{$color-brown};
   --color-dark: #{$color-dark};
 }
@@ -15,6 +15,16 @@ body {
 }
 
 ::selection {
-  background-color: $color-burgundy;
+  background-color: $color-primary;
   color: $color-white;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
